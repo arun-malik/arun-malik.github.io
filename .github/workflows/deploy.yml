@@ -4,9 +4,12 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
-  # Daily redeploy so scheduled posts (tools/embargo.py) go live: 14:30 UTC = 06:30 PST / 07:30 PDT.
+  # Fallback redeploys so scheduled posts (tools/embargo.py) go live even if the data-stories agent is offline.
+  # GitHub often starts scheduled runs hours late, so there are several; the agent dispatches a deploy at release time.
   schedule:
     - cron: "30 14 * * *"
+    - cron: "15 17 * * *"
+    - cron: "15 20 * * *"
 
 permissions:
   contents: read
