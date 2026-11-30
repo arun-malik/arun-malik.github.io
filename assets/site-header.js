@@ -23,6 +23,7 @@
       '<a href="/" class="site-name" style="font-size:1.125rem;font-weight:700;color:var(--text,#111827);text-decoration:none;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,sans-serif">Arun Malik</a>',
       '<div class="nav-links" style="display:flex;gap:1.5rem;align-items:center">',
       '<a href="/series/" style="color:var(--text-secondary,#6b7280);text-decoration:none;font-size:0.875rem;font-weight:500;font-family:-apple-system,sans-serif">Series</a>',
+      '<a href="/data-stories/" style="color:var(--text-secondary,#6b7280);text-decoration:none;font-size:0.875rem;font-weight:500;font-family:-apple-system,sans-serif">Data Stories</a>',
       '<a href="/talks/" style="color:var(--text-secondary,#6b7280);text-decoration:none;font-size:0.875rem;font-weight:500;font-family:-apple-system,sans-serif">Presentations</a>',
       '<a href="/about/" style="color:var(--text-secondary,#6b7280);text-decoration:none;font-size:0.875rem;font-weight:500;font-family:-apple-system,sans-serif">About</a>',
       '<a href="/contact/" style="color:var(--text-secondary,#6b7280);text-decoration:none;font-size:0.875rem;font-weight:500;font-family:-apple-system,sans-serif">Contact</a>',
