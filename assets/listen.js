@@ -25,6 +25,8 @@
     var n = v.name;
     if (!/^en/i.test(v.lang)) return -1;
     var s = 0;
+    if (/AvaMultilingual/i.test(n)) s += 200;           // preferred default
+    else if (/EmmaMultilingual/i.test(n)) s += 190;
     if (/Natural|Neural/i.test(n)) s += 100;            // Edge online voices (Aria, Jenny, Guy ...)
     if (/Premium|Enhanced/i.test(n)) s += 80;           // Apple downloaded voices
     if (/^Google/i.test(n)) s += 60;                    // Chrome
@@ -217,6 +219,7 @@
         var accent = (v.lang.split(/[-_]/)[1] || '').toUpperCase();
         opt.value = v.name;
         opt.textContent = v.name.replace(/^(Microsoft|Google)\s+/, '').replace(/\s+-\s+English.*$/, '').replace(/\s*Online\s*/, ' ')
+          .replace(/Multilingual/, ' Multilingual')
           .replace(/\s*\(Natural\)/, '').replace(/\s+/g, ' ').trim() + (accent ? ' (' + accent + ')' : '');
         if (voice && v.name === voice.name) opt.selected = true;
         groups[g].appendChild(opt);
