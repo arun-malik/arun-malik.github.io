@@ -9,7 +9,7 @@
 
   var SKIP = 'pre, table, svg, script, style, button, select, nav, header, footer, details, .references, .ref-list, ' +
     '.data-sources, .chart-hint, .ds-chart, .ds-data, .chart-figure figcaption, .page-toolbar, .breadcrumb-bar, .share-popup, .giscus, ' +
-    '.listen-extras, .sr-only, .visually-hidden, [aria-hidden="true"], [hidden]';
+    '.listen-extras, .crumb, .sr-only, .visually-hidden, [aria-hidden="true"], [hidden]';
   var BLOCKS = 'h1, h2, h3, h4, h5, p, li, blockquote, figcaption, dt, dd, .chart-title';
   var RATES = [0.9, 1, 1.15, 1.3, 1.5];
   var ICON_PAUSE = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> Pause';
@@ -60,7 +60,14 @@
   function textOf(el) {
     var c = el.cloneNode(true);
     c.querySelectorAll(SKIP).forEach(function (x) { x.remove(); });
+    c.querySelectorAll('.so-what > span').forEach(function (x) { x.textContent += ': '; });
     return clean(c.textContent || '');
+  }
+  // Same block id as narrate.py key(): first 32 letters and digits of the visible text, lowercased.
+  function blockKey(el) {
+    var c = el.cloneNode(true);
+    c.querySelectorAll(SKIP).forEach(function (x) { x.remove(); });
+    return (c.textContent || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 32);
   }
   function sentences(t) {
     // Split only where punctuation is followed by a space, so 92.2% and v2026.11.27 stay whole.
@@ -96,7 +103,7 @@
     els.forEach(function (el) {
       var t = textOf(el);
       if (!t) return;
-      var heading = /^H\d$/.test(el.tagName) || el.classList.contains('chart-title');
+      var heading = /^H\d$/.test(el.tagName) || el.classList.contains('chart-title') || el.classList.contains('insight-n');
       if (el.classList.contains('chart-title')) t = 'Chart: ' + t;
       if (heading && !/[.!?:]$/.test(t)) t += '.';
       var ss = sentences(t);
@@ -140,6 +147,19 @@
 
     function showSpeed() { speedBtn.textContent = rate + 'x'; }
     showSpeed();
+    var current = null, userScrolled = 0;
+    function watchScroll() {
+      ['wheel', 'touchmove', 'keydown'].forEach(function (ev) { window.addEventListener(ev, function () { userScrolled = Date.now(); }, { passive: true }); });
+    }
+    function mark(el) {
+      if (current === el) return;
+      if (current) current.classList.remove('listen-now');
+      current = el;
+      if (!el) return;
+      el.classList.add('listen-now');
+      var r = el.getBoundingClientRect();
+      if (Date.now() - userScrolled > 5000 && (r.top < 70 || r.bottom > window.innerHeight - 40)) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
     function setState(s) {
       o.listen.style.display = s === 'idle' ? '' : 'none';
       o.pause.style.display = s === 'idle' ? 'none' : '';
@@ -149,20 +169,42 @@
       document.documentElement.classList.toggle('listen-reading', s !== 'idle');
     }
 
-    // Pre-recorded narration
+    // Pre-recorded narration (data stories: narrate.py writes narration.mp3 plus narration.json with block start times)
     if (audioSrc) {
-      var audio = new Audio(audioSrc);
+      var audio = new Audio(audioSrc), marks = [], blocks = [], at = -1;
       audio.preload = 'none';
-      audio.onended = function () { setState('idle'); };
+      fetch(audioSrc.replace(/\.mp3$/, '.json')).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
+        if (!m || !m.blocks) return;
+        var els = Array.prototype.filter.call(contentRoot().querySelectorAll(BLOCKS), function (el) { return !el.closest(SKIP) && !el.querySelector(BLOCKS); });
+        if (!contentRoot().contains(document.querySelector('h1'))) els.unshift(document.querySelector('h1'));
+        var from = 0;
+        m.blocks.forEach(function (b) {
+          for (var i = from; i < els.length; i++) {
+            if (els[i] && blockKey(els[i]) === b.key) { marks.push(b.t); blocks.push(els[i]); from = i + 1; return; }
+          }
+        });
+      }).catch(function () {});
+      audio.addEventListener('timeupdate', function () {
+        var i = marks.length - 1;
+        while (i >= 0 && marks[i] > audio.currentTime + 0.05) i--;
+        if (i !== at) { at = i; mark(blocks[i] || null); }
+      });
+      audio.onended = function () { mark(null); setState('idle'); };
       o.listen.addEventListener('click', function () { audio.playbackRate = rate; audio.play(); setState('playing'); });
       o.pause.addEventListener('click', function () { if (audio.paused) { audio.play(); setState('playing'); } else { audio.pause(); setState('paused'); } });
-      o.stop.addEventListener('click', function () { audio.pause(); audio.currentTime = 0; setState('idle'); });
+      o.stop.addEventListener('click', function () { audio.pause(); audio.currentTime = 0; mark(null); at = -1; setState('idle'); });
       speedBtn.addEventListener('click', function () { rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length]; store('rate', rate); audio.playbackRate = rate; showSpeed(); });
+      document.addEventListener('click', function (e) {
+        if (o.listen.style.display !== 'none' || e.target.closest('a, button, select, input, summary, .page-toolbar')) return;
+        var el = e.target.closest(BLOCKS), i = el ? blocks.indexOf(el) : -1;
+        if (i >= 0) { audio.currentTime = marks[i]; if (audio.paused) { audio.play(); setState('playing'); } }
+      });
+      watchScroll();
       return;
     }
 
     // Browser speech
-    var chunks = [], idx = 0, gen = 0, state = 'idle', current = null, voice = null, userScrolled = 0, timer = null;
+    var chunks = [], idx = 0, gen = 0, state = 'idle', voice = null, timer = null;
     function fillVoices() {
       var list = englishVoices();
       voice = pickVoice();
@@ -178,18 +220,7 @@
     }
     fillVoices();
     if (synth.addEventListener) synth.addEventListener('voiceschanged', fillVoices);
-
-    ['wheel', 'touchmove', 'keydown'].forEach(function (ev) { window.addEventListener(ev, function () { userScrolled = Date.now(); }, { passive: true }); });
-
-    function mark(el) {
-      if (current === el) return;
-      if (current) current.classList.remove('listen-now');
-      current = el;
-      if (!el) return;
-      el.classList.add('listen-now');
-      var r = el.getBoundingClientRect();
-      if (Date.now() - userScrolled > 5000 && (r.top < 70 || r.bottom > window.innerHeight - 40)) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
-    }
+    watchScroll();
     function halt() { gen++; clearTimeout(timer); synth.cancel(); }
     function finish() { halt(); mark(null); state = 'idle'; setState('idle'); }
     function speakNext() {
