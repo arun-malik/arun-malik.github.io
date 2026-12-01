@@ -9,9 +9,8 @@
 
   var SKIP = 'pre, table, svg, script, style, button, select, nav, header, footer, details, .references, .ref-list, ' +
     '.data-sources, .chart-hint, .ds-chart, .ds-data, .chart-figure figcaption, .page-toolbar, .breadcrumb-bar, .share-popup, .giscus, ' +
-    '.listen-extras, .crumb, .sr-only, .visually-hidden, [aria-hidden="true"], [hidden]';
+    '.listen-panel, .crumb, .sr-only, .visually-hidden, [aria-hidden="true"], [hidden]';
   var BLOCKS = 'h1, h2, h3, h4, h5, p, li, blockquote, figcaption, dt, dd, .chart-title';
-  var RATES = [0.9, 1, 1.15, 1.3, 1.5];
   var ICON_PAUSE = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> Pause';
   var ICON_RESUME = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg> Resume';
   var synth = window.speechSynthesis;
@@ -122,9 +121,19 @@
     var s = document.createElement('style');
     s.id = 'listen-css';
     s.textContent = '.listen-now{background:rgba(59,130,246,.12);box-shadow:0 0 0 6px rgba(59,130,246,.12);border-radius:4px;transition:background .3s,box-shadow .3s}' +
-      '.listen-extras{display:inline-flex;gap:.4rem;align-items:center}' +
-      '.listen-extras select{max-width:200px;background:var(--bg-secondary,#f9fafb);border:1px solid var(--border,#e5e7eb);border-radius:6px;padding:.45rem .5rem;font-size:.8125rem;font-family:-apple-system,sans-serif;color:var(--text-secondary,#6b7280)}' +
-      '@media (max-width:640px){.listen-extras select{max-width:120px}}';
+      '.ab-btn.is-active{color:var(--accent,#2563eb);border-color:var(--accent,#2563eb)}' +
+      '.listen-panel{position:fixed;left:50%;top:1.5rem;transform:translateX(-50%);z-index:1001;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;' +
+      'padding:.45rem .75rem;background:var(--bg,#fff);border:1px solid var(--border,#e5e7eb);border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.1);' +
+      'font:500 .8125rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text-secondary,#4b5563);max-width:calc(100vw - 1.5rem)}' +
+      '.listen-panel[hidden]{display:none}' +
+      '.listen-panel button{display:inline-flex;align-items:center;gap:.3rem;background:none;border:1px solid var(--border,#e5e7eb);border-radius:6px;padding:.3rem .6rem;font:inherit;color:inherit;cursor:pointer}' +
+      '.listen-panel button:first-child{background:var(--accent,#2563eb);border-color:var(--accent,#2563eb);color:#fff}' +
+      '.listen-panel button svg{width:14px;height:14px}' +
+      '.lp-speed{display:inline-flex;align-items:center;gap:.4rem;padding:0 .25rem}' +
+      '.lp-speed input{width:110px;accent-color:var(--accent,#2563eb)}' +
+      '.lp-speed output{min-width:2.6em;font-variant-numeric:tabular-nums;color:var(--text,#111827)}' +
+      '.listen-panel select{max-width:210px;background:var(--bg-secondary,#f9fafb);border:1px solid var(--border,#e5e7eb);border-radius:6px;padding:.4rem .5rem;font:inherit;color:inherit}' +
+      '@media (max-width:640px){.listen-panel{left:.75rem;right:.75rem;top:.75rem;transform:none;justify-content:center}.lp-speed input{width:90px}.listen-panel select{max-width:100%;flex:1 1 100%}}';
     document.head.appendChild(s);
   }
 
@@ -132,23 +141,36 @@
   function bind(o) {
     injectCss();
     var audioSrc = (document.querySelector('meta[name="listen-audio"]') || {}).content;
-    var rate = parseFloat(store('rate')) || 1;
-    if (RATES.indexOf(rate) < 0) rate = 1;
+    var rate = Math.min(2, Math.max(0.75, parseFloat(store('rate')) || 1));
 
-    var extras = document.createElement('span');
-    extras.className = 'listen-extras';
-    extras.hidden = true;
-    var speedBtn = document.createElement('button');
-    speedBtn.className = 'ab-btn';
-    speedBtn.title = 'Reading speed';
+    // Voice controls live in a small floating panel that appears only while listening.
+    var panel = document.createElement('div');
+    panel.className = 'listen-panel';
+    panel.setAttribute('role', 'region');
+    panel.setAttribute('aria-label', 'Listen controls');
+    panel.hidden = true;
+    var speedWrap = document.createElement('label');
+    speedWrap.className = 'lp-speed';
+    speedWrap.innerHTML = '<span>Speed</span>';
+    var speed = document.createElement('input');
+    speed.type = 'range'; speed.min = '0.75'; speed.max = '2'; speed.step = '0.05'; speed.value = String(rate);
+    speed.setAttribute('aria-label', 'Reading speed');
+    var speedOut = document.createElement('output');
+    speedWrap.appendChild(speed); speedWrap.appendChild(speedOut);
     var voiceSel = document.createElement('select');
     voiceSel.setAttribute('aria-label', 'Voice');
-    extras.appendChild(speedBtn);
-    if (!audioSrc) { extras.appendChild(voiceSel); o.pause.title = 'Tip: click any paragraph to jump there'; }
-    o.stop.after(extras);
+    o.pause.style.display = ''; o.stop.style.display = '';
+    panel.appendChild(o.pause); panel.appendChild(o.stop); panel.appendChild(speedWrap);
+    if (!audioSrc) { panel.appendChild(voiceSel); panel.title = 'Tip: click any paragraph to jump there'; }
+    document.body.appendChild(panel);
+    var listenHtml = o.listen.innerHTML;
 
-    function showSpeed() { speedBtn.textContent = rate + 'x'; }
+    function showSpeed() { speedOut.textContent = rate.toFixed(2).replace(/0$/, '').replace(/\.0$/, '') + 'x'; }
     showSpeed();
+    function onSpeed(live, done) {
+      speed.addEventListener('input', function () { rate = parseFloat(speed.value); showSpeed(); if (live) live(); });
+      speed.addEventListener('change', function () { store('rate', rate); if (done) done(); });
+    }
     var current = null, userScrolled = 0;
     function watchScroll() {
       ['wheel', 'touchmove', 'keydown'].forEach(function (ev) { window.addEventListener(ev, function () { userScrolled = Date.now(); }, { passive: true }); });
@@ -159,15 +181,16 @@
       current = el;
       if (!el) return;
       el.classList.add('listen-now');
-      var r = el.getBoundingClientRect();
-      if (Date.now() - userScrolled > 5000 && (r.top < 70 || r.bottom > window.innerHeight - 40)) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      var r = el.getBoundingClientRect(), top = panel.hidden ? 70 : panel.getBoundingClientRect().bottom + 16;
+      if (Date.now() - userScrolled > 5000 && (r.top < top || r.bottom > window.innerHeight - 40)) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
     }
     function setState(s) {
-      o.listen.style.display = s === 'idle' ? '' : 'none';
-      o.pause.style.display = s === 'idle' ? 'none' : '';
-      o.stop.style.display = s === 'idle' ? 'none' : '';
+      o.listen.innerHTML = s === 'idle' ? listenHtml : listenHtml.replace(/Listen\s*$/, 'Listening');
+      o.listen.classList.toggle('is-active', s !== 'idle');
+      o.listen.setAttribute('aria-pressed', s !== 'idle');
       o.pause.innerHTML = s === 'paused' ? ICON_RESUME : ICON_PAUSE;
-      extras.hidden = s === 'idle';
+      panel.hidden = s === 'idle';
+      if (s !== 'idle') { var rr = document.querySelector('.reading-resume'); if (rr) rr.remove(); }
       document.documentElement.classList.toggle('listen-reading', s !== 'idle');
     }
 
@@ -192,12 +215,12 @@
         if (i !== at) { at = i; mark(blocks[i] || null); }
       });
       audio.onended = function () { mark(null); setState('idle'); };
-      o.listen.addEventListener('click', function () { audio.playbackRate = rate; audio.play(); setState('playing'); });
+      o.listen.addEventListener('click', function () { if (!panel.hidden) return; audio.playbackRate = rate; audio.play(); setState('playing'); });
       o.pause.addEventListener('click', function () { if (audio.paused) { audio.play(); setState('playing'); } else { audio.pause(); setState('paused'); } });
       o.stop.addEventListener('click', function () { audio.pause(); audio.currentTime = 0; mark(null); at = -1; setState('idle'); });
-      speedBtn.addEventListener('click', function () { rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length]; store('rate', rate); audio.playbackRate = rate; showSpeed(); });
+      onSpeed(function () { audio.playbackRate = rate; });
       document.addEventListener('click', function (e) {
-        if (o.listen.style.display !== 'none' || e.target.closest('a, button, select, input, summary, .page-toolbar')) return;
+        if (panel.hidden || e.target.closest('a, button, select, input, summary, .page-toolbar, .listen-panel')) return;
         var el = e.target.closest(BLOCKS), i = el ? blocks.indexOf(el) : -1;
         if (i >= 0) { audio.currentTime = marks[i]; if (audio.paused) { audio.play(); setState('playing'); } }
       });
@@ -259,6 +282,7 @@
     }
 
     o.listen.addEventListener('click', function () {
+      if (state !== 'idle') return;
       chunks = buildChunks(contentRoot());
       if (!chunks.length) return;
       fillVoices();
@@ -270,11 +294,7 @@
       halt(); state = 'paused'; setState('paused');
     });
     o.stop.addEventListener('click', finish);
-    speedBtn.addEventListener('click', function () {
-      rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
-      store('rate', rate); showSpeed();
-      if (state === 'playing') playFrom(idx);
-    });
+    onSpeed(null, function () { if (state === 'playing') playFrom(idx); });
     voiceSel.addEventListener('change', function () {
       store('voice', voiceSel.value);
       voice = pickVoice();
