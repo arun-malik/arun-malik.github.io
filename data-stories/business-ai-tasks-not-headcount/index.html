@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="business AI adoption, AI augmentation, task substitution, employment, headcount, Census Bureau, BTOS, workflow redesign">
+    <!-- Open Graph / Social Cards -->
+    <meta property="og:title" content="Business AI is changing tasks more than headcount">
+    <meta property="og:description" content="Among AI-using businesses, 43.7% enhanced employee tasks and 10.1% had AI perform tasks previously done by employees. Yet 95.7% reported no AI-related employment change. Two cuts of the Census data point to workflow redesign, not an automatic headcount reduction.">
+    <meta property="og:url" content="https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Business AI is changing tasks more than headcount">
+    <meta name="twitter:description" content="Among AI-using businesses, 43.7% enhanced employee tasks and 10.1% had AI perform tasks previously done by employees. Yet 95.7% reported no AI-related employment change. Two cuts of the Census data point to workflow redesign, not an automatic headcount reduction.">
+    <link rel="alternate" type="application/atom+xml" title="Arun Malik" href="/feed.xml">
+    <meta name="publish-at" content="2026-12-09T06:00-08:00">
+    <title>Business AI is changing tasks more than headcount - Arun Malik</title>
+    <meta name="description" content="Among AI-using businesses, 43.7% enhanced employee tasks and 10.1% had AI perform tasks previously done by employees. Yet 95.7% reported no AI-related employment change. Two cuts of the Census data point to workflow redesign, not an automatic headcount reduction.">
+    <link rel="canonical" href="https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.json">
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "uti9a22v45");
+    </script>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9SFX09D06W"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-9SFX09D06W');
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Business AI is changing tasks more than headcount", "description": "Among AI-using businesses, 43.7% enhanced employee tasks and 10.1% had AI perform tasks previously done by employees. Yet 95.7% reported no AI-related employment change. Two cuts of the Census data point to workflow redesign, not an automatic headcount reduction.", "datePublished": "2026-12-09", "url": "https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/", "image": "https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/og.png", "isPartOf": {"@type": "CollectionPage", "name": "Data Stories", "url": "https://blog.arunmalik.dev/data-stories/"}, "author": {"@type": "Person", "name": "Arun Malik", "url": "https://blog.arunmalik.dev/about/"}}</script>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --text: #1f2328;
+            --text-secondary: #656d76; --accent: #2563eb; --border: #d0d7de;
+            --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        [data-theme="dark"] {
+            color-scheme: dark;
+            --bg: #0d1117; --bg-secondary: #161b22; --text: #e6edf3;
+            --text-secondary: #a0a9b5; --accent: #79b8ff; --border: #30363d;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 1rem; line-height: 1.8; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+        a { color: var(--accent); text-underline-offset: 0.18em; }
+        a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .skip-link { position: absolute; top: -5rem; left: 1rem; z-index: 10000; background: var(--bg); padding: 0.5rem 1rem; }
+        .skip-link:focus { top: 0.5rem; }
+        .site-header { padding: 2.5rem 0 1.75rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+        .site-nav, .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+        .site-nav { justify-content: space-between; }
+        .site-name { font-size: 1.125rem; font-weight: 700; color: var(--text); text-decoration: none; }
+        .nav-links { gap: 1.25rem; }
+        .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--text-secondary); text-decoration: none; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text); }
+        .theme-btn { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0.25rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; }
+        .crumb { margin: 0 0 0.75rem; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+        .crumb a { text-decoration: none; }
+        .blog-header { padding-bottom: 1.5rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); }
+        h1 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.18; letter-spacing: -0.035em; text-wrap: balance; }
+        .blog-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.8125rem; color: var(--text-secondary); }
+        .blog-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem; }
+        .blog-tags span { padding: 0.1rem 0.6rem; border: 1px solid var(--border); border-radius: 999px; font-size: 0.75rem; color: var(--text-secondary); }
+        .lede { font-size: 1.15rem; line-height: 1.7; }
+        .content p { margin: 0 0 1.25rem; }
+        .content h2 { margin: 2.75rem 0 1rem; font-size: 1.4rem; line-height: 1.35; letter-spacing: -0.015em; }
+        .kstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 1.75rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .kstat { padding: 1rem 1.25rem 1rem 0; }
+        .kstat + .kstat { padding-left: 1.25rem; border-left: 1px solid var(--border); }
+        .kv { font-size: 2rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+        .kl { margin-top: 0.35rem; font-size: 0.8125rem; line-height: 1.5; color: var(--text-secondary); }
+        .chart-figure { margin: 2.25rem 0; padding: 1.25rem 1.25rem 1rem; border: 1px solid var(--border); border-radius: 10px; }
+        .chart-title { margin: 0 0 0.15rem !important; font-weight: 700; line-height: 1.45; }
+        .chart-hint { margin: 0 0 0.75rem !important; font-size: 0.8125rem; line-height: 1.6; color: var(--text-secondary); }
+        .ds-chart { width: 100%; }
+        .ds-data { margin-top: 0.75rem; font-size: 0.8125rem; }
+        .ds-data summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+        .ds-data[open] summary { margin-bottom: 0.5rem; }
+        .ds-data { overflow-x: auto; }
+        figcaption { margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.8125rem; line-height: 1.7; }
+        .data-sources { padding-left: 1.25rem; font-size: 0.9375rem; }
+        .data-sources li { margin-bottom: 0.85rem; }
+        .data-sources a, .assumptions a, .method a, figcaption a { overflow-wrap: anywhere; }
+        .assumptions { padding-left: 1.25rem; font-size: 0.9375rem; }
+        .assumptions li { margin-bottom: 0.6rem; }
+        .method { padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--bg-secondary); font-size: 0.9375rem; }
+        .insights-intro { color: var(--text-secondary); }
+        .insight { margin: 2.5rem 0 3rem; }
+        .insight-n { margin: 0 0 0.2rem !important; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+        .insight h3 { margin: 0 0 0.75rem; font-size: 1.25rem; line-height: 1.4; letter-spacing: -0.01em; }
+        .insight .chart-figure { margin: 1.25rem 0 1rem; }
+        .insight-method { font-size: 0.875rem; line-height: 1.7; color: var(--text-secondary); padding-left: 0.9rem; border-left: 2px solid var(--border); }
+        .pull { margin: 2.25rem 0; padding: 0.35rem 0 0.35rem 1.35rem; border-left: 5px solid var(--accent); }
+        .pull p { margin: 0 !important; font-size: clamp(1.3rem, 3.2vw, 1.65rem); font-weight: 700; line-height: 1.4; letter-spacing: -0.015em; text-wrap: balance; }
+        .so-what { padding: 0.8rem 1rem; border-radius: 8px; background: color-mix(in srgb, var(--accent) 9%, var(--bg)); font-weight: 600; line-height: 1.6; }
+        .so-what span { display: block; margin-bottom: 0.15rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+        .ds-table { width: 100%; border-collapse: collapse; }
+        .ds-table th, .ds-table td { padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+        .ds-table th:first-child, .ds-table td:last-child:not(:nth-child(2)) { text-align: left; }
+        @media (max-width: 680px) { .container { padding: 0 1.15rem; } .site-header { padding-top: 1.5rem; } .chart-figure { padding: 0.75rem; } .kstat + .kstat { padding-left: 0; border-left: 0; border-top: 1px solid var(--border); } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to article</a>
+    <div class="container">
+        <header class="site-header">
+            <nav class="site-nav" aria-label="Main navigation">
+                <a class="site-name" href="/">Arun Malik</a>
+                <div class="nav-links">
+                    <a href="/series/">Series</a>
+                    <a href="/data-stories/" class="active" aria-current="page">Data Stories</a>
+                    <a href="/talks/">Presentations</a>
+                    <a href="/about/">About</a>
+                    <a href="/contact/">Contact</a>
+                    <button class="theme-btn" id="themeToggle" type="button" title="Toggle theme" aria-label="Toggle theme">
+                        <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                        <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <main id="main-content">
+            <article>
+                <header class="blog-header">
+                    <p class="crumb"><a href="../">Data stories</a> &middot; AI</p>
+                    <h1>Business AI is changing tasks more than headcount</h1>
+                    <div class="blog-meta"><span>Arun Malik</span><span>&middot;</span><span><time datetime="2026-12-09">December 9, 2026</time></span><span>&middot;</span><span>Data story</span></div>
+                    <div class="blog-tags" aria-label="Topics"><span>Data Story</span><span>AI</span><span>Engineering Leadership</span></div>
+                </header>
+                <div class="content">
+                    <p class="lede">Among AI-using businesses, 43.7% enhanced employee tasks and 10.1% had AI perform tasks previously done by employees. Yet 95.7% reported no AI-related employment change. Two cuts of the Census data point to workflow redesign, not an automatic headcount reduction.</p>
+                    <div class="kstats"><div class="kstat"><div class="kv">3.9 to 5.7x</div><div class="kl">task enhancement / substitution across all seven firm sizes</div></div><div class="kstat"><div class="kv">95.7%</div><div class="kl">of AI-using businesses report no AI-related employment change</div></div></div>
+
+                    <noscript><p><img src="card.png" alt="Task enhancement beats substitution at every firm size" width="100%"></p></noscript>
+                    <p>AI adoption, task automation and layoffs are three different claims. Collapsing them into one story makes a poor engineering plan. The Census Bureau's 2026 Business Trends and Outlook Survey (BTOS) AI supplement lets us separate what companies say happened to tasks from what they say happened to employment.</p>
+                    <p>This is a historical snapshot, not a November hiring report. The supplement was collected from <strong>November 17, 2025 through February 8, 2026</strong>. The questions below ask about the six months before each business's response. All three headline figures describe businesses that reported using AI in any business function, not all businesses or all workers.</p>
+                    <figure class="chart-figure" id="chart-reported-effects" aria-labelledby="title-reported-effects">
+                        <p class="chart-title" id="title-reported-effects">The proof: task changes are not headcount changes</p>
+                        <p class="chart-hint">Shares of AI-using businesses, looking back six months. Enhancement and substitution can overlap; employment is a separate question.</p>
+                        <div class="ds-chart" data-spec="spec-reported-effects" style="height:340px" role="img" aria-label="The proof: task changes are not headcount changes"></div>
+                        <script type="application/json" id="spec-reported-effects">{"id": "business-ai-tasks-not-headcount-reported-effects", "option": {"grid": {"left": 12, "right": 65, "top": 20, "bottom": 30, "containLabel": true}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}, "valueFormatter": "fmt:pct1"}, "xAxis": {"type": "value", "min": 0, "max": 100, "axisLabel": {"formatter": "{value}%"}}, "yAxis": {"type": "category", "inverse": true, "data": ["Enhanced employee tasks", "Performed former\nemployee tasks", "No AI-related\nemployment change"], "axisTick": {"show": false}, "axisLabel": {"width": 210, "overflow": "break"}}, "series": [{"name": "AI-using businesses", "type": "bar", "barWidth": "48%", "data": [43.7, 10.1, 95.7], "label": {"show": true, "position": "right", "formatter": "fmt:pct1", "fontWeight": "bold"}}]}, "magic": [], "zoom": null, "static": {}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Reported effect</th><th scope="col">AI-using businesses (%)</th><th scope="col">Standard error (percentage points)</th><th scope="col">Question ID</th><th scope="col">Answer ID</th></tr></thead><tbody><tr><th scope="row">Enhanced employee tasks</th><td>43.7</td><td>0.15</td><td>3</td><td>2</td></tr><tr><th scope="row">Performed former employee tasks</th><td>10.1</td><td>0.15</td><td>3</td><td>1</td></tr><tr><th scope="row">No AI-related employment change</th><td>95.7</td><td>0.14</td><td>6</td><td>3</td></tr></tbody></table></details>
+                        <figcaption>US Census Bureau, BTOS AI Supplement 2026, national estimates, scope 2, questions 3 and 6. Chart by Arun Malik. <a href="data-reported-effects.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                    <p>The contrast is concrete: 43.7% enhanced employee tasks, 10.1% had AI perform tasks previously done by employees, and 95.7% reported no change in total employment due to AI. The employment question also reports 2.3% increased and 2.0% decreased. That is not a net jobs estimate: a business with a small change and one with a large change each contribute to a company-level response share.</p>
+                    <p>Enhancement and task substitution are overlapping responses, not a pie chart. One company can use AI to help employees with some tasks and perform other tasks itself. Neither response tells us how many workers, hours or tasks changed. To see whether the national story hides a different pattern underneath, I re-cut the employee-size table and compared two substitution targets.</p>
+                    <h2 id="insights">What the raw data does not show at first glance</h2>
+                    <p class="insights-intro">The chart above is the proof. The findings below are derived: they come from joining, re-cutting or reasoning across the data, and each one shows how it was derived.</p>
+                    <section class="insight" id="insight-augmentation-across-sizes" aria-labelledby="ih-augmentation-across-sizes">
+                        <p class="insight-n">Insight 1</p>
+                        <h3 id="ih-augmentation-across-sizes">1. The augmentation lead survives every size cut</h3>
+                        <p><p>A national average can hide very different businesses. Here, the direction survives every cut: the share enhancing employee tasks is <strong>3.9 to 5.7 times</strong> the share having AI perform former employee tasks across all seven employee-size classes.</p><p>The smallest class reports 42.8% enhancement versus 10.9% substitution, a 3.93x ratio. The largest reports 54.1% versus 11.5%, or 4.70x. The point-estimate peak is in the 50 to 99 employee class, not the largest firms: 48.0% / 8.4% = 5.71x. This is a broadly repeated pattern, not evidence of a smooth size gradient.</p></p>
+                        <p class="so-what"><span>So what</span>Make task enhancement a first-class objective at every firm size, not a consolation prize for failing to automate a job.</p>
+                    <figure class="chart-figure" id="chart-size-ratios" aria-labelledby="title-size-ratios">
+                        <p class="chart-title" id="title-size-ratios">Task enhancement beats substitution at every firm size</p>
+                        <p class="chart-hint">Employee size class. Each bar divides the enhancement share by the task-substitution share within that class. A ratio of 1 means equal response shares, not equal numbers of tasks.</p>
+                        <div class="ds-chart" data-spec="spec-size-ratios" style="height:490px" role="img" aria-label="Task enhancement beats substitution at every firm size"></div>
+                        <script type="application/json" id="spec-size-ratios">{"id": "business-ai-tasks-not-headcount-size-ratios", "option": {"grid": {"left": 12, "right": 70, "top": 18, "bottom": 45, "containLabel": true}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}, "valueFormatter": "fmt:num"}, "xAxis": {"type": "value", "min": 0, "max": 6, "name": "Enhancement / task substitution", "nameLocation": "middle", "nameGap": 30, "axisLabel": {"formatter": "{value}x"}}, "yAxis": {"type": "category", "inverse": true, "data": ["1 to 4", "5 to 9", "10 to 19", "20 to 49", "50 to 99", "100 to 249", "250 or more"], "axisTick": {"show": false}, "axisLabel": {"width": 135}}, "series": [{"name": "Ratio of business response shares", "type": "bar", "barWidth": "55%", "data": [3.93, 4.59, 5.29, 5.21, 5.71, 5.41, 4.7], "label": {"show": true, "position": "right", "formatter": "{c}x", "fontWeight": "bold"}, "markLine": {"silent": true, "symbol": "none", "label": {"show": false}, "data": [{"xAxis": 1}]}}]}, "magic": [], "zoom": null, "static": {"grid": {"left": 12, "right": 100, "top": 12, "bottom": 55, "containLabel": true}, "xAxis": {"name": "Enhancement / substitution", "nameGap": 36}, "yAxis": {"axisLabel": {"width": 195, "fontSize": 26}}, "series": [{"label": {"fontSize": 28}}]}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Employee size class</th><th scope="col">Enhancement (%)</th><th scope="col">Task substitution (%)</th><th scope="col">Enhancement SE (pp)</th><th scope="col">Substitution SE (pp)</th><th scope="col">Enhancement / substitution (x)</th></tr></thead><tbody><tr><th scope="row">1 to 4</th><td>42.8</td><td>10.9</td><td>0.31</td><td>0.14</td><td>3.93</td></tr><tr><th scope="row">5 to 9</th><td>43.1</td><td>9.4</td><td>0.41</td><td>0.38</td><td>4.59</td></tr><tr><th scope="row">10 to 19</th><td>44.4</td><td>8.4</td><td>0.62</td><td>0.39</td><td>5.29</td></tr><tr><th scope="row">20 to 49</th><td>44.8</td><td>8.6</td><td>0.33</td><td>0.3</td><td>5.21</td></tr><tr><th scope="row">50 to 99</th><td>48.0</td><td>8.4</td><td>0.82</td><td>0.58</td><td>5.71</td></tr><tr><th scope="row">100 to 249</th><td>52.5</td><td>9.7</td><td>0.94</td><td>0.61</td><td>5.41</td></tr><tr><th scope="row">250 or more</th><td>54.1</td><td>11.5</td><td>0.9</td><td>0.66</td><td>4.7</td></tr></tbody></table></details>
+                        <figcaption>Derived from US Census Bureau, BTOS AI Supplement 2026, employment-size estimates, scope 2, question 3. Chart by Arun Malik. <a href="data-size-ratios.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                        <p class="insight-method"><strong>How I derived this:</strong> <p><strong>How I derived this:</strong> In the workbook's <em>Employment Response Estimates</em> sheet, filter Scope = 2 and Question ID = 3. For each Empsize A through G, take Answer ID 2 (supplement or enhance a task) as A and Answer ID 1 (perform a former employee task) as S. Compute <strong>R = A / S</strong>, using the published percentages before rounding the ratio. In size order: 42.8/10.9 = 3.93; 43.1/9.4 = 4.59; 44.4/8.4 = 5.29; 44.8/8.6 = 5.21; 48.0/8.4 = 5.71; 52.5/9.7 = 5.41; 54.1/11.5 = 4.70. The Data Dictionary maps A through G to employee classes. Matching rows in <em>Employment Standard Errors</em> supply the SE columns in the table.</p></p>
+                    </section>
+                    <section class="insight" id="insight-systems-substitution" aria-labelledby="ih-systems-substitution">
+                        <p class="insight-n">Insight 2</p>
+                        <h3 id="ih-systems-substitution">2. The other substitution target is already in the stack</h3>
+                        <p><p>Substitution is not synonymous with replacing employees. <strong>16.1%</strong> of AI-using businesses report AI performing operations previously performed by existing software or equipment, versus <strong>10.1%</strong> reporting former employee tasks. That is <strong>1.59x as common</strong>, a 6.0 percentage-point gap.</p><p>This shifts the engineering question: which operations are moving into AI, and which existing systems still need to run alongside it? The survey measures operations taken over, not licences cancelled or equipment retired. A system can remain in place even after AI assumes part of its work.</p></p>
+                        <p class="so-what"><span>So what</span>Include existing system operations in the AI workflow review, then verify dependencies before assuming any tool can be retired.</p>
+                    <figure class="chart-figure" id="chart-systems-before-tasks" aria-labelledby="title-systems-before-tasks">
+                        <p class="chart-title" id="title-systems-before-tasks">AI takes over existing systems&#x27; operations 1.59x as often</p>
+                        <p class="chart-hint">National business shares indexed to employee-task substitution = 1. Hover for the index; the data table includes the underlying percentages.</p>
+                        <div class="ds-chart" data-spec="spec-systems-before-tasks" style="height:310px" role="img" aria-label="AI takes over existing systems&#x27; operations 1.59x as often"></div>
+                        <script type="application/json" id="spec-systems-before-tasks">{"id": "business-ai-tasks-not-headcount-systems-before-tasks", "option": {"grid": {"left": 12, "right": 60, "top": 20, "bottom": 40, "containLabel": true}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}, "valueFormatter": "fmt:num"}, "xAxis": {"type": "value", "min": 0, "max": 2, "interval": 0.5, "axisLabel": {"formatter": "{value}x"}}, "yAxis": {"type": "category", "inverse": true, "data": ["Former employee\ntasks (baseline)", "Existing software /\nequipment operations"], "axisTick": {"show": false}, "axisLabel": {"width": 230, "overflow": "break"}}, "series": [{"name": "Relative business share", "type": "bar", "barWidth": "44%", "data": [1, 1.59], "label": {"show": true, "position": "right", "formatter": "{c}x", "fontWeight": "bold"}}]}, "magic": [], "zoom": null, "static": {}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Reported use of AI</th><th scope="col">AI-using businesses (%)</th><th scope="col">Standard error (percentage points)</th><th scope="col">Index: employee-task substitution = 1</th><th scope="col">Question ID</th><th scope="col">Answer ID</th></tr></thead><tbody><tr><th scope="row">Performed former employee tasks</th><td>10.1</td><td>0.15</td><td>1.0</td><td>3</td><td>1</td></tr><tr><th scope="row">Performed operations of existing software/equipment</th><td>16.1</td><td>0.17</td><td>1.59</td><td>5</td><td>1</td></tr></tbody></table></details>
+                        <figcaption>Derived from US Census Bureau, BTOS AI Supplement 2026, national estimates, scope 2, questions 3 and 5. Chart by Arun Malik. <a href="data-systems-before-tasks.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                        <p class="insight-method"><strong>How I derived this:</strong> <p><strong>How I derived this:</strong> In <em>National Response Estimates</em>, keep Scope = 2. Take Question ID 5, Answer ID 1 (Yes) = 16.1%, and Question ID 3, Answer ID 1 = 10.1%. Set employee-task substitution to the baseline: <strong>I(task) = 10.1 / 10.1 = 1; I(system operations) = 16.1 / 10.1 = 1.594059..., rounded to 1.59</strong>. The absolute gap is <strong>16.1 - 10.1 = 6.0 percentage points</strong>. These are separate questions with the same defined company population, not mutually exclusive buckets. Matching rows in <em>National Standard Errors</em> supply the SEs.</p></p>
+                    </section>
+                    <h2>What this means for engineering leaders</h2>
+                    <blockquote class="pull"><p>Redesign the workflow before rewriting the headcount plan.</p></blockquote>
+                    <p>Start an AI review with the unit of work. Which task gets faster or better? Which operation moves from a person or an existing system into AI? Who owns verification, exceptions and the handoff? Those are separate entries in a workflow map, not interchangeable entries in a staffing model.</p>
+                    <p>Measure quality, cycle time, rework and exception load before counting capacity as savings. If AI assumes an existing system's operation, map integrations and fallback paths before removing the old dependency. If it enhances an employee task, decide where the released time goes and check that output quality survives. These are leadership recommendations, not measured outcomes in the survey.</p>
+                    <p>The data does not promise that AI will never reduce employment. It says that in this collection, reported task enhancement was much more common than task substitution, and reported AI-related employment stability was the dominant response. It does not establish that AI caused the observed outcomes, what would have happened without AI, or how the balance will evolve. Plan around the distinction the data actually measures.</p>
+                    <h2 id="method">How these numbers were produced</h2>
+                    <div class="method"><p>I downloaded <a href="https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table_2026.xlsx" target="_blank" rel="noopener">the Census AI Supplement Table 2026 workbook</a> on November 30, 2026 and used published response estimates, not respondent microdata. The proof uses national Scope 2, Question 3, Answers 2 and 1, and Question 6, Answer 3. Employment increases and decreases use Question 6, Answers 1 and 2. The insights use the matching employee-size rows and national Question 5, Answer 1. The workbook's Data Dictionary defines the population and employee classes. I retain the downloaded workbook in the story's data folder; <code>verify_data.py</code> re-extracts the selected rows, checks the chart tables and saves an audit CSV.</p><p>The historical downloads page gives the collection dates. The BTOS About and Methodology pages describe employer-business coverage, survey weighting and sampling error. All derived figures are arithmetic on published weighted company shares. Tables include published standard errors in percentage points; ratios are descriptive point estimates, not causal effects or counts of workers. Small categorical charts stay simple: hover and data tables help, but chart-type switches and zoom would add little here.</p></div>
+                    <h2 id="assumptions">Assumptions and limitations</h2>
+                    <ul class="assumptions">
+                        <li><strong>Population and unit.</strong> Workbook Scope 2 means companies reporting AI use in any business function. These are survey-weighted shares of companies, not shares of employees, tasks, hours, payroll or economic output. They are not adoption rates among all businesses.</li>
+                        <li><strong>Coverage.</strong> BTOS covers in-scope single- and multi-location employer businesses in the United States, District of Columbia and Puerto Rico. Nonemployers are outside the target population. Census excludes specified industries, including agricultural production, railroads, the Postal Service, central banking, funds and trusts, NAICS 813 organizations, private households and public administration, plus specified unclassified businesses. This is not the whole labor market.</li>
+                        <li><strong>Timing.</strong> The supplement's 2026 label is not a full-year observation. Collection ran November 17, 2025 to February 8, 2026. Each outcome question looks back six months from the respondent's own response date, so there is no single common six-month outcome window. Access on November 30 does not make these November conditions.</li>
+                        <li><strong>Definition.</strong> AI includes the workbook's broad business-function wording and examples such as machine learning, natural language processing, virtual agents and voice recognition. It is not limited to generative AI, coding assistants or autonomous agents. I do not compare this snapshot with earlier, narrower adoption questions.</li>
+                        <li><strong>Overlapping task responses.</strong> Enhancement and task substitution in Question 3 can coexist within one company. A/S divides marginal company shares; it is not the odds of an exclusive choice, a count of augmented tasks per automated task or a measure of productivity.</li>
+                        <li><strong>Cross-question comparison.</strong> Questions 3 and 5 both use Scope 2, but no company-level joint table is supplied here. The 16.1% and 10.1% groups may overlap. Their 6.0 percentage-point difference is not a share doing only system substitution, and their sum is not a unique company count.</li>
+                        <li><strong>Existing-system wording.</strong> Question 5 asks whether AI performed operations previously performed by existing software or equipment. It does not establish that software licences were cancelled, spending fell or equipment was retired. Taking over an operation is not necessarily replacing the whole system.</li>
+                        <li><strong>Employment interpretation.</strong> No change means respondents attributed no total-employment change to AI, not that their total headcount was otherwise unchanged. Task substitution does not establish layoffs. The 2.3% increase and 2.0% decrease shares cannot be subtracted to estimate net jobs, and 95.7% stability does not establish unchanged roles or hiring.</li>
+                        <li><strong>Derivation and rounding.</strong> Size ratios use published enhancement percentages divided by published substitution percentages, with no further weighting. Charts and tables round ratios to two decimals; the card summarizes the minimum and maximum to one decimal, 3.9 to 5.7x. National system-operations substitution / task substitution = 16.1/10.1 = 1.59x; the gap is 6.0 percentage points. Inputs were already rounded by Census. National statistics are not an unweighted average of the seven size classes.</li>
+                        <li><strong>Sampling uncertainty.</strong> Published national SEs are 0.15 percentage points for enhancement, 0.15 for task substitution, 0.17 for system-operations substitution and 0.14 for no AI-related employment change. Size-specific SEs are retained in the table. The workbook does not publish the cross-estimate covariances needed for design-based ratio SEs, so I do not assume independence or invent ratio confidence intervals. Ratios and the apparent peak are descriptive; close size-class differences should not be treated as statistically established rankings.</li>
+                        <li><strong>Survey and causal limits.</strong> Responses are self-reported and subject to sampling and nonsampling error, including nonresponse and interpretation. Published weighting does not eliminate every bias. No counterfactual, magnitude of employment changes or longer-run causal effect is measured here. This cross-section is not a forecast and cannot settle the future job-exposure debate.</li>
+                        <li><strong>Leadership judgment.</strong> Prioritizing workflow maps, verification, cycle time, quality and dependency reviews before revising headcount assumptions is my recommendation. The survey does not test these practices or show their financial return. The title summarizes reported relative prevalence, not the magnitude of task or employment effects.</li>
+                    </ul>
+                    <h2 id="sources">Sources and datasets</h2>
+                    <p>All figures come from the public sources below. Credit for the underlying data belongs to them; the charts, groupings and any mistakes are mine. Charts are built with <a href="https://echarts.apache.org/" target="_blank" rel="noopener">Apache ECharts</a>.</p>
+                    <ol class="data-sources">
+                        <li><a href="https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table_2026.xlsx" target="_blank" rel="noopener">BTOS AI Supplement Table 2026</a>, US Census Bureau (Accessed November 30, 2026; collected November 17, 2025 to February 8, 2026). Dataset: <a href="https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table_2026.xlsx" target="_blank" rel="noopener">https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table_2026.xlsx</a>. Used for: All chart inputs and arithmetic; National and Employment Response Estimates, matching Standard Errors sheets, and Data Dictionary, scope 2, questions 3, 5 and 6.</li>
+                        <li><a href="https://www.census.gov/hfp/btos/data_downloads?tab=historical" target="_blank" rel="noopener">BTOS historical downloads and documentation</a>, US Census Bureau (Accessed November 30, 2026). Dataset: <a href="https://www.census.gov/hfp/btos/data_downloads?tab=historical" target="_blank" rel="noopener">https://www.census.gov/hfp/btos/data_downloads?tab=historical</a>. Used for: AI Supplement Table 2026 collection dates, listed as 11/17/2025 to 02/08/2026.</li>
+                        <li><a href="https://www.census.gov/hfp/btos/about" target="_blank" rel="noopener">BTOS About the Data</a>, US Census Bureau (Accessed November 30, 2026). Dataset: <a href="https://www.census.gov/hfp/btos/about" target="_blank" rel="noopener">https://www.census.gov/hfp/btos/about</a>. Used for: Employer-business coverage, supplement timing and broad AI question wording.</li>
+                        <li><a href="https://www.census.gov/hfp/btos/methodology" target="_blank" rel="noopener">BTOS Methodology</a>, US Census Bureau (Accessed November 30, 2026). Dataset: <a href="https://www.census.gov/hfp/btos/methodology" target="_blank" rel="noopener">https://www.census.gov/hfp/btos/methodology</a>. Used for: Target population, industry exclusions, survey weighting, standard errors and nonsampling-error limits.</li>
+                    </ol>
+                </div>
+            </article>
+        </main>
+    </div>
+    <script>
+        const toggle = document.getElementById('themeToggle');
+        const sun = document.getElementById('sunIcon');
+        const moon = document.getElementById('moonIcon');
+        function setTheme(dark) {
+            document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+            sun.style.display = dark ? 'block' : 'none';
+            moon.style.display = dark ? 'none' : 'block';
+            localStorage.setItem('theme', dark ? 'dark' : 'light');
+        }
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved === 'dark' || (!saved && prefersDark));
+        toggle.addEventListener('click', () => {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            setTheme(!isDark);
+        });
+    </script>
+    <script src="../../assets/vendor/echarts/echarts.min.js"></script>
+    <script src="../../assets/datastory.js"></script>
+    <script src="/assets/site-header.js"></script>
+    <script src="/assets/nav-active.js"></script>
+    <script src="/assets/site-footer.js"></script>
+    <script src="/series/series-data.js"></script>
+    <script src="/assets/search.js"></script><script src="/assets/article-enhance.js"></script>
+    <script src="/assets/action-bar.js?v=2"></script>
+    <script src="/assets/reading-save.js"></script>
+    <script src="/assets/giscus.js"></script>
+    <script src="/assets/analytics.js" defer></script>
+</body>
+</html>
