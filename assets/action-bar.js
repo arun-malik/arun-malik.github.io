@@ -266,7 +266,7 @@
     var go = function() { window.BlogListen.bind({ listen: listenBtn, pause: pauseBtn, stop: stopBtn }); };
     if (window.BlogListen) return go();
     var s = document.createElement('script');
-    s.src = '/assets/listen.js?v=2';
+    s.src = '/assets/listen.js?v=3';
     s.onload = go;
     document.head.appendChild(s);
   }

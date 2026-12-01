@@ -36,7 +36,7 @@
     return s;
   }
   function englishVoices() {
-    return synth.getVoices().filter(function (v) { return voiceScore(v) >= 0; })
+    return synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); })
       .sort(function (a, b) { return voiceScore(b) - voiceScore(a) || a.name.localeCompare(b.name); });
   }
   function pickVoice() {
@@ -121,7 +121,7 @@
     s.id = 'listen-css';
     s.textContent = '.listen-now{background:rgba(59,130,246,.12);box-shadow:0 0 0 6px rgba(59,130,246,.12);border-radius:4px;transition:background .3s,box-shadow .3s}' +
       '.listen-extras{display:inline-flex;gap:.4rem;align-items:center}' +
-      '.listen-extras select{max-width:170px;background:var(--bg-secondary,#f9fafb);border:1px solid var(--border,#e5e7eb);border-radius:6px;padding:.45rem .5rem;font-size:.8125rem;font-family:-apple-system,sans-serif;color:var(--text-secondary,#6b7280)}' +
+      '.listen-extras select{max-width:200px;background:var(--bg-secondary,#f9fafb);border:1px solid var(--border,#e5e7eb);border-radius:6px;padding:.45rem .5rem;font-size:.8125rem;font-family:-apple-system,sans-serif;color:var(--text-secondary,#6b7280)}' +
       '@media (max-width:640px){.listen-extras select{max-width:120px}}';
     document.head.appendChild(s);
   }
@@ -209,13 +209,19 @@
       var list = englishVoices();
       voice = pickVoice();
       voiceSel.innerHTML = '';
+      var groups = {};
       list.forEach(function (v) {
+        var g = voiceScore(v) >= 50 ? 'Natural voices' : 'More voices';
+        if (!groups[g]) { groups[g] = document.createElement('optgroup'); groups[g].label = g; }
         var opt = document.createElement('option');
+        var accent = (v.lang.split(/[-_]/)[1] || '').toUpperCase();
         opt.value = v.name;
-        opt.textContent = v.name.replace(/^Microsoft\s+/, '').replace(/\s+-\s+English.*$/, '').replace(/\s*\(Natural\)/, ' (natural)');
+        opt.textContent = v.name.replace(/^(Microsoft|Google)\s+/, '').replace(/\s+-\s+English.*$/, '').replace(/\s*Online\s*/, ' ')
+          .replace(/\s*\(Natural\)/, '').replace(/\s+/g, ' ').trim() + (accent ? ' (' + accent + ')' : '');
         if (voice && v.name === voice.name) opt.selected = true;
-        voiceSel.appendChild(opt);
+        groups[g].appendChild(opt);
       });
+      ['Natural voices', 'More voices'].forEach(function (g) { if (groups[g]) voiceSel.appendChild(groups[g]); });
       voiceSel.style.display = list.length > 1 ? '' : 'none';
     }
     fillVoices();
