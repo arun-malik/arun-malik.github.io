@@ -21,7 +21,7 @@
     return {
       axisLine: { lineStyle: { color: line } },
       axisTick: { lineStyle: { color: line } },
-      axisLabel: { color: text, fontSize: size },
+      axisLabel: { color: text, fontSize: size, hideOverlap: true },
       nameTextStyle: { color: text, fontSize: size },
       splitLine: { lineStyle: { color: grid } }
     };
