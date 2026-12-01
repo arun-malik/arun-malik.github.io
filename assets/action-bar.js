@@ -60,7 +60,7 @@
     row.className = 'action-row';
 
     // Listen button
-    if ('speechSynthesis' in window) {
+    if ('speechSynthesis' in window || document.querySelector('meta[name="listen-audio"]')) {
       var listenBtn = createButton('listen', '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg> Listen');
       var pauseBtn = createButton('pause', '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> Pause');
       var stopBtn = createButton('stop', '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg> Stop');
@@ -261,30 +261,14 @@
     return dateStr;
   }
 
+  // The reading engine lives in listen.js (voice choice, pacing, highlighting, pre-recorded narration).
   function setupListen(listenBtn, pauseBtn, stopBtn) {
-    listenBtn.addEventListener('click', function() {
-      speechSynthesis.cancel();
-      var content = document.querySelector('.article-content') || document.querySelector('article') || document.body;
-      var clone = content.cloneNode(true);
-      clone.querySelectorAll('pre, code, .references, .ref-list, table, nav, header, footer, script, style, .page-toolbar, .breadcrumb-bar').forEach(function(el) { el.remove(); });
-      var text = clone.textContent.replace(/\s+/g, ' ').trim();
-      var utterance = new SpeechSynthesisUtterance(text);
-      utterance.rate = 1.0;
-      var voices = speechSynthesis.getVoices();
-      var pref = voices.find(function(v) { return v.name.indexOf('Microsoft') >= 0 && v.lang.indexOf('en') === 0; }) || voices.find(function(v) { return v.lang.indexOf('en-') === 0; });
-      if (pref) utterance.voice = pref;
-      utterance.onend = function() { showPlay(); };
-      speechSynthesis.speak(utterance);
-      listenBtn.style.display = 'none';
-      pauseBtn.style.display = '';
-      stopBtn.style.display = '';
-    });
-    pauseBtn.addEventListener('click', function() {
-      if (speechSynthesis.paused) { speechSynthesis.resume(); pauseBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> Pause'; }
-      else { speechSynthesis.pause(); pauseBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg> Resume'; }
-    });
-    stopBtn.addEventListener('click', function() { speechSynthesis.cancel(); showPlay(); });
-    function showPlay() { listenBtn.style.display = ''; pauseBtn.style.display = 'none'; stopBtn.style.display = 'none'; }
+    var go = function() { window.BlogListen.bind({ listen: listenBtn, pause: pauseBtn, stop: stopBtn }); };
+    if (window.BlogListen) return go();
+    var s = document.createElement('script');
+    s.src = '/assets/listen.js?v=1';
+    s.onload = go;
+    document.head.appendChild(s);
   }
 
   function setupShare(btn, popup, wrap, title, url) {
