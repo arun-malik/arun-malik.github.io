@@ -189,7 +189,34 @@
     } else {
       delete o.toolbox;
     }
+    if (rec) fitBarLabels(o, rec);
     return o;
+  }
+
+  // Inside bar labels are blanked when their segment is too small to hold the text
+  // (thin stacked segments on phones), and come back when the chart is wide enough.
+  function first(a) { return Array.isArray(a) ? a[0] : a; }
+  function fitBarLabels(o, rec) {
+    var xAxis = first(o.xAxis) || {}, yAxis = first(o.yAxis) || {};
+    var horizontal = xAxis.type === "value" && yAxis.type !== "value";
+    (o.series || []).forEach(function (s) {
+      var lab = s.label;
+      if (s.type !== "bar" || !lab || !lab.show) return;
+      if (lab.position && String(lab.position).indexOf("inside") !== 0) return;
+      var orig = lab.formatter, size = lab.fontSize || 12;
+      lab.formatter = function (p) {
+        var text = typeof orig === "function" ? orig(p)
+          : typeof orig === "string" ? orig.replace(/\{c\}/g, valueOf(p)).replace(/\{b\}/g, p.name).replace(/\{a\}/g, p.seriesName)
+          : num(valueOf(p));
+        try {
+          var v = Number(valueOf(p)), q = horizontal ? { xAxisIndex: s.xAxisIndex || 0 } : { yAxisIndex: s.yAxisIndex || 0 };
+          var px = Math.abs(rec.chart.convertToPixel(q, v) - rec.chart.convertToPixel(q, 0));
+          var need = horizontal ? String(text).length * size * 0.6 + 6 : size + 4;
+          if (isFinite(px) && px < need) return "";
+        } catch (e) { /* coordinate system not ready: keep the label */ }
+        return text;
+      };
+    });
   }
 
   function isDark() { return document.documentElement.getAttribute("data-theme") === "dark"; }
