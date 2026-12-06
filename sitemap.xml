@@ -223,11 +223,11 @@
 <!-- embargo:2026-12-16T06:00-08:00 -->
   <url><loc>https://blog.arunmalik.dev/data-stories/cloud-outages-start-with-a-change/</loc><lastmod>2026-12-16</lastmod><priority>0.8</priority></url>
 <!-- /embargo -->
-<!-- embargo:2026-12-09T06:00-08:00 -->
-  <url><loc>https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-<!-- /embargo -->
   <url><loc>https://blog.arunmalik.dev/data-stories/rsa-records-versus-real-risk/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
 <!-- embargo:2026-12-09T05:00-08:00 -->
   <url><loc>https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+<!-- /embargo -->
+<!-- embargo:2026-12-12T05:00-08:00 -->
+  <url><loc>https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
 <!-- /embargo -->
 </urlset>
