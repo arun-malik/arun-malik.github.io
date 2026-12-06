@@ -5,7 +5,7 @@
   <link href="https://blog.arunmalik.dev/feed.xml" rel="self"/>
   <link href="https://blog.arunmalik.dev/"/>
   <id>https://blog.arunmalik.dev/</id>
-  <updated>2026-11-26T09:00:00-08:00</updated>
+  <updated>2026-12-06T09:00:00-08:00</updated>
   <author>
     <name>Arun Malik</name>
   </author>
@@ -20,6 +20,15 @@
     <category term="Data Story"/><category term="AI"/><category term="Engineering Leadership"/>
   </entry>
 <!-- /embargo -->
+  <entry>
+    <title>How far are the new factoring records from breaking modern RSA</title>
+    <link href="https://blog.arunmalik.dev/data-stories/rsa-records-versus-real-risk/"/>
+    <id>https://blog.arunmalik.dev/data-stories/rsa-records-versus-real-risk/</id>
+    <published>2026-12-06T09:00:00-08:00</published>
+    <updated>2026-12-06T09:00:00-08:00</updated>
+    <summary>AI-assisted factoring has lowered the engineering barrier to attacking old keys. It has not demonstrated a break of RSA-2048. Two public records, one cost model and the December statements show why migration deserves a budget without the panic.</summary>
+    <category term="Data Story"/><category term="Security"/><category term="Cryptography"/>
+  </entry>
 <!-- embargo:2026-12-16T06:00-08:00 -->
   <entry>
     <title>Most outages start with a change, not a storm</title>

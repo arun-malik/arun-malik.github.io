@@ -1,0 +1,4 @@
+Target,Work relative to RSA-260,Status,Work relative to RSA-1024
+RSA-260,1,Measured baseline,0.012836970474967908
+RSA-1024,77.9,Projection from GNFS model,1
+RSA-2048,91200000000,Projection from GNFS model,1170731707.317073

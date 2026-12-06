@@ -1,0 +1,5 @@
+Target,Modulus bits,Status
+RSA-260,862,Completed record
+RSA-896,896,Completed record
+RSA-1024,1024,Legacy reference key size
+RSA-2048,2048,Modern reference key size

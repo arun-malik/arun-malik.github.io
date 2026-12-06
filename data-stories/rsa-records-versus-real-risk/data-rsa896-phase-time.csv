@@ -1,0 +1,9 @@
+RSA-896 phase,Reported wall hours
+Polynomial selection,14.9
+Test sieving and launch,2.2
+Sieving,90.9
+Filtering,21.9
+Krylov,58.8
+Krylov check and lingen,40.2
+mksol and gather,7.4
+Characters and square root,5.3

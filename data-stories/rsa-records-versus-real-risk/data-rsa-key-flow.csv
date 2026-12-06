@@ -1,0 +1,10 @@
+Diagram element,Relationship or role,Verified modulus bits,Status
+Prime factors p and q,Private inputs; n = p * q,,Conceptual RSA relationship
+Public modulus n,Part of the public key; used to encrypt,,Conceptual RSA relationship
+Private key,Built using p and q; used to decrypt,,Conceptual RSA relationship
+Factoring attack,Recover p and q from public n,,Conceptual attack direction
+Classical GNFS,Collect relations; solve sparse system; recover factors,,Attack used by the two reported records
+Quantum attack model,Requires a suitable fault-tolerant quantum computer,,"Conditional resource model, not the mechanism of these records"
+RSA-260,Published p * q equals n,862,Verified record
+RSA-896,Published p * q equals n,896,Verified record
+RSA-2048,Reference modulus size,2048,Not a completed attack in these reports

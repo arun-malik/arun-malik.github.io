@@ -1,0 +1,3 @@
+# Copilot sessions that edited files in this folder (managed by tools/session_log.py)
+# first_seen       | last_seen        | updates | session_id                           | session_name
+2026-12-06 09:57 | 2026-12-06 09:57 |       1 | 480559b0-4448-5dc3-afe8-e86711f13608 | Data Stories Agent (tower-docker)
