@@ -211,9 +211,6 @@
 <!-- embargo:2026-11-30T06:00-08:00 -->
   <url><loc>https://blog.arunmalik.dev/data-stories/</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
 <!-- /embargo -->
-<!-- embargo:2026-12-07T06:00-08:00 -->
-  <url><loc>https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-<!-- /embargo -->
 <!-- embargo:2026-12-02T06:00-08:00 -->
   <url><loc>https://blog.arunmalik.dev/data-stories/dev-ai-trust-gap/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <!-- /embargo -->
@@ -230,4 +227,7 @@
   <url><loc>https://blog.arunmalik.dev/data-stories/business-ai-tasks-not-headcount/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 <!-- /embargo -->
   <url><loc>https://blog.arunmalik.dev/data-stories/rsa-records-versus-real-risk/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<!-- embargo:2026-12-09T05:00-08:00 -->
+  <url><loc>https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+<!-- /embargo -->
 </urlset>

@@ -9,6 +9,17 @@
   <author>
     <name>Arun Malik</name>
   </author>
+<!-- embargo:2026-12-09T05:00-08:00 -->
+  <entry>
+    <title>Data centres could take up to half of new US electricity demand by 2028</title>
+    <link href="https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/"/>
+    <id>https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/</id>
+    <published>2026-12-09T05:00:00-08:00</published>
+    <updated>2026-12-09T05:00:00-08:00</updated>
+    <summary>The IEA says global data centre electricity will more than double by 2030. Join that to the US Department of Energy&#x27;s LBNL report and two less obvious things appear: data centres could absorb between a sixth and a half of all new US demand, and the gap between the forecasts is now bigger than the entire industry was in 2023.</summary>
+    <category term="Data Story"/><category term="Infrastructure"/>
+  </entry>
+<!-- /embargo -->
   <entry>
     <title>How far are the new factoring records from breaking modern RSA</title>
     <link href="https://blog.arunmalik.dev/data-stories/rsa-records-versus-real-risk/"/>
@@ -71,17 +82,6 @@
     <updated>2026-12-02T06:00:00-08:00</updated>
     <summary>Stack Overflow&#x27;s 2026 survey shows what developers use AI for today. Re-cut the full 19-task table by momentum and a different story appears: the next wave is security and production operations, and only 6.6% of developers trust AI with important decisions.</summary>
     <category term="Data Story"/><category term="AI"/>
-  </entry>
-<!-- /embargo -->
-<!-- embargo:2026-12-07T06:00-08:00 -->
-  <entry>
-    <title>Data centres could take up to half of new US electricity demand by 2028</title>
-    <link href="https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/"/>
-    <id>https://blog.arunmalik.dev/data-stories/ai-datacentre-power-doubles/</id>
-    <published>2026-12-07T06:00:00-08:00</published>
-    <updated>2026-12-07T06:00:00-08:00</updated>
-    <summary>The IEA says global data centre electricity will more than double by 2030. Join that to the US Department of Energy&#x27;s LBNL report and two less obvious things appear: data centres could absorb between a sixth and a half of all new US demand, and the gap between the forecasts is now bigger than the entire industry was in 2023.</summary>
-    <category term="Data Story"/><category term="Infrastructure"/>
   </entry>
 <!-- /embargo -->
 
