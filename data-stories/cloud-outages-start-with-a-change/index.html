@@ -97,6 +97,9 @@
         .assumptions { padding-left: 1.25rem; font-size: 0.9375rem; }
         .assumptions li { margin-bottom: 0.6rem; }
         .method { padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--bg-secondary); font-size: 0.9375rem; }
+        .watch-link { margin: 0.85rem 0 0; font-size: 0.9375rem; }
+        .video-embed { position: relative; aspect-ratio: 16 / 9; margin: 1rem 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; }
+        .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
         .insights-intro { color: var(--text-secondary); }
         .insight { margin: 2.5rem 0 3rem; }
         .insight-n { margin: 0 0 0.2rem !important; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
@@ -139,6 +142,7 @@
                     <h1>Most outages start with a change, not a storm</h1>
                     <div class="blog-meta"><span>Arun Malik</span><span>&middot;</span><span><time datetime="2026-12-16">December 16, 2026</time></span><span>&middot;</span><span>Data story</span></div>
                     <div class="blog-tags" aria-label="Topics"><span>Data Story</span><span>Cloud reliability</span><span>SRE</span></div>
+                    <p class="watch-link"><a href="#video">&#9654; Watch the video version</a> or <a href="https://youtu.be/bYsdaNharnQ" target="_blank" rel="noopener">open it on YouTube</a></p>
                 </header>
                 <div class="content">
                     <p class="lede">I classified 287 public outage write-ups from four independent sources: 182 company postmortems collected across the industry, plus the published incident reviews of AWS, Azure and Google Cloud. In every source a change is the most common trigger, between 44% and 63%. Pooled, 163 of 287 (57%) started with something someone shipped.</p>
@@ -226,6 +230,12 @@
                         <li><a href="https://abcnews.com/US/timeline-faa-nationwide-ground-stop-developed/story?id=138141388" target="_blank" rel="noopener">Timeline: how the FAA nationwide ground stop developed</a>, ABC News (2026-11-28). Dataset: <a href="https://abcnews.com/US/timeline-faa-nationwide-ground-stop-developed/story?id=138141388" target="_blank" rel="noopener">https://abcnews.com/US/timeline-faa-nationwide-ground-stop-developed/story?id=138141388</a>. Used for: Context only: timeline of the November 13 ground stop.</li>
                         <li><a href="https://www.aljazeera.com/news/2026/11/17/us-bank-outage-what-caused-chase-problems-and-zelle-payment-delays" target="_blank" rel="noopener">US bank outage: what caused Chase problems and Zelle payment delays</a>, Al Jazeera (2026-11-28). Dataset: <a href="https://www.aljazeera.com/news/2026/11/17/us-bank-outage-what-caused-chase-problems-and-zelle-payment-delays" target="_blank" rel="noopener">https://www.aljazeera.com/news/2026/11/17/us-bank-outage-what-caused-chase-problems-and-zelle-payment-delays</a>. Used for: Context only: Chase&#x27;s statement that a software bug, not a cyberattack, caused the November 16 outage.</li>
                     </ol>
+                    <h2 id="video">Watch the video</h2>
+                    <p>The same story, numbers and sources as a video.</p>
+                    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/bYsdaNharnQ" title="What causes cloud outages? Most start with a change" loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                    <p><a href="https://youtu.be/bYsdaNharnQ" target="_blank" rel="noopener">Watch on YouTube</a></p>
                 </div>
             </article>
         </main>

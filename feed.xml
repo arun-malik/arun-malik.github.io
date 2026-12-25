@@ -9,6 +9,17 @@
   <author>
     <name>Arun Malik</name>
   </author>
+<!-- embargo:2026-12-16T06:00-08:00 -->
+  <entry>
+    <title>Most outages start with a change, not a storm</title>
+    <link href="https://blog.arunmalik.dev/data-stories/cloud-outages-start-with-a-change/"/>
+    <id>https://blog.arunmalik.dev/data-stories/cloud-outages-start-with-a-change/</id>
+    <published>2026-12-16T06:00:00-08:00</published>
+    <updated>2026-12-16T06:00:00-08:00</updated>
+    <summary>I classified 287 public outage write-ups from four independent sources: 182 company postmortems collected across the industry, plus the published incident reviews of AWS, Azure and Google Cloud. In every source a change is the most common trigger, between 44% and 63%. Pooled, 163 of 287 (57%) started with something someone shipped.</summary>
+    <category term="Data Story"/><category term="Cloud reliability"/><category term="SRE"/>
+  </entry>
+<!-- /embargo -->
 <!-- embargo:2026-12-12T05:00-08:00 -->
   <entry>
     <title>Business AI is changing tasks more than headcount</title>
@@ -62,17 +73,6 @@
     <summary>AI-assisted factoring has lowered the engineering barrier to attacking old keys. It has not demonstrated a break of RSA-2048. Two public records, one cost model and the December statements show why migration deserves a budget without the panic.</summary>
     <category term="Data Story"/><category term="Security"/><category term="Cryptography"/>
   </entry>
-<!-- embargo:2026-12-16T06:00-08:00 -->
-  <entry>
-    <title>Most outages start with a change, not a storm</title>
-    <link href="https://blog.arunmalik.dev/data-stories/cloud-outages-start-with-a-change/"/>
-    <id>https://blog.arunmalik.dev/data-stories/cloud-outages-start-with-a-change/</id>
-    <published>2026-12-16T06:00:00-08:00</published>
-    <updated>2026-12-16T06:00:00-08:00</updated>
-    <summary>I classified 287 public outage write-ups from four independent sources: 182 company postmortems collected across the industry, plus the published incident reviews of AWS, Azure and Google Cloud. In every source a change is the most common trigger, between 44% and 63%. Pooled, 163 of 287 (57%) started with something someone shipped.</summary>
-    <category term="Data Story"/><category term="Cloud reliability"/><category term="SRE"/>
-  </entry>
-<!-- /embargo -->
 <!-- embargo:2026-12-14T06:00-08:00 -->
   <entry>
     <title>How much agent capability survives a higher reliability bar</title>
