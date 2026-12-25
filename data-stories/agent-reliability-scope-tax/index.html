@@ -97,6 +97,9 @@
         .assumptions { padding-left: 1.25rem; font-size: 0.9375rem; }
         .assumptions li { margin-bottom: 0.6rem; }
         .method { padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--bg-secondary); font-size: 0.9375rem; }
+        .watch-link { margin: 0.85rem 0 0; font-size: 0.9375rem; }
+        .video-embed { position: relative; aspect-ratio: 16 / 9; margin: 1rem 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; }
+        .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
         .insights-intro { color: var(--text-secondary); }
         .insight { margin: 2.5rem 0 3rem; }
         .insight-n { margin: 0 0 0.2rem !important; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
@@ -139,6 +142,7 @@
                     <h1>How much agent capability survives a higher reliability bar</h1>
                     <div class="blog-meta"><span>Arun Malik</span><span>&middot;</span><span><time datetime="2026-12-14">December 14, 2026</time></span><span>&middot;</span><span>Data story</span></div>
                     <div class="blog-tags" aria-label="Topics"><span>Data Story</span><span>AI</span></div>
+                    <p class="watch-link"><a href="#video">&#9654; Watch the video version</a> or <a href="https://youtu.be/ytxMJYB8KO8" target="_blank" rel="noopener">open it on YouTube</a></p>
                 </header>
                 <div class="content">
                     <p class="lede">A longer task horizon is not a dependable delegation budget. Requiring 80% rather than 50% predicted success removes 81.1% of the median evaluated configuration&#x27;s horizon in METR Time Horizon 1.1. The threshold also reverses Claude Opus 4.6 and Gemini 3.1 Pro on point estimates, not statistically established superiority.</p>
@@ -233,6 +237,12 @@
                         <li><a href="https://metr.org/assets/task_results_1_1.yaml" target="_blank" rel="noopener">Time Horizon 1.1 task outcomes</a>, METR (accessed Nov 28, 2026). Dataset: <a href="https://metr.org/assets/task_results_1_1.yaml" target="_blank" rel="noopener">task_results_1_1.yaml, downloaded snapshot</a>. Used for: human_minutes, n_successes, n_runs and suite version checks for task outcomes below each agent&#x27;s H80. License: CC BY 4.0, per METR&#x27;s time horizons page.</li>
                         <li><a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">Task completion time horizons</a>, METR (accessed Nov 28, 2026). Dataset: <a href="https://metr.org/time-horizons/" target="_blank" rel="noopener">Methodology, FAQs and dated updates, no separate numerical dataset</a>. Used for: human-duration interpretation, fitted probability definition, task and scaffold limits, 16-hour warning and inactive-update status.</li>
                     </ol>
+                    <h2 id="video">Watch the video</h2>
+                    <p>The same story, numbers and sources as a video.</p>
+                    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/ytxMJYB8KO8" title="AI Agents: Set the Reliability Bar Before You Pick the Model" loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                    <p><a href="https://youtu.be/ytxMJYB8KO8" target="_blank" rel="noopener">Watch on YouTube</a></p>
                 </div>
             </article>
         </main>
