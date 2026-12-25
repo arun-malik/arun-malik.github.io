@@ -96,6 +96,9 @@
         .assumptions { padding-left: 1.25rem; font-size: 0.9375rem; }
         .assumptions li { margin-bottom: 0.6rem; }
         .method { padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--bg-secondary); font-size: 0.9375rem; }
+        .watch-link { margin: 0.85rem 0 0; font-size: 0.9375rem; }
+        .video-embed { position: relative; aspect-ratio: 16 / 9; margin: 1rem 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; }
+        .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
         .insights-intro { color: var(--text-secondary); }
         .insight { margin: 2.5rem 0 3rem; }
         .insight-n { margin: 0 0 0.2rem !important; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
@@ -138,6 +141,7 @@
                     <h1>How far are the new factoring records from breaking modern RSA</h1>
                     <div class="blog-meta"><span>Arun Malik</span><span>&middot;</span><span><time datetime="2026-12-06">December 6, 2026</time></span><span>&middot;</span><span>Data story</span></div>
                     <div class="blog-tags" aria-label="Topics"><span>Data Story</span><span>Security</span><span>Cryptography</span></div>
+                    <p class="watch-link"><a href="#video">&#9654; Watch the video version</a> or <a href="https://youtu.be/1c5lqWG_Oog" target="_blank" rel="noopener">open it on YouTube</a></p>
                 </header>
                 <div class="content">
                     <p class="lede">AI-assisted factoring has lowered the engineering barrier to attacking old keys. It has not demonstrated a break of RSA-2048. Two public records, one cost model and the December statements show why migration deserves a budget without the panic.</p>
@@ -241,6 +245,12 @@
                         <li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">Joint statement on transition to post-quantum cryptography</a>, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle, hosted by Anthropic (Checked Dec 6, 2026). Dataset: <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</a>. Used for: Nine named company signatories and endorsement of accelerated NIST post-quantum migration, context only..</li>
                         <li><a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research" target="_blank" rel="noopener">NCSC statement on recent post-quantum cryptography research</a>, National Cyber Security Centre (Dec 1, updated Dec 3, 2026; checked Dec 6). Dataset: <a href="https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research" target="_blank" rel="noopener">https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</a>. Used for: Assessment of theoretical lattice research, ML-KEM and ML-DSA scope, migration priorities and agility guidance, context only..</li>
                     </ol>
+                    <h2 id="video">Watch the video</h2>
+                    <p>The same story, numbers and sources as a video.</p>
+                    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/1c5lqWG_Oog" title="AI factoring records vs RSA-2048: fund migration, not panic" loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                    <p><a href="https://youtu.be/1c5lqWG_Oog" target="_blank" rel="noopener">Watch on YouTube</a></p>
                 </div>
             </article>
         </main>
