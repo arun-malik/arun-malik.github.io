@@ -1,0 +1,3 @@
+# Copilot sessions that edited files in this folder (managed by tools/session_log.py)
+# first_seen       | last_seen        | updates | session_id                           | session_name
+2026-12-28 15:23 | 2026-12-28 15:23 |       1 | 1b62476a-3f9e-4b74-a12c-7ad4454984b3 | Personal views disclaimer in blog footer
