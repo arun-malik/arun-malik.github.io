@@ -1,0 +1,11 @@
+Model,Estimated training compute (1e26 FLOP)
+Grok 4,5.0000000000001
+GPT-4.5,3.8
+Grok 3,3.5
+GPT-5,0.66
+Llama 4 Behemoth (preview),0.518400000000001
+Claude 3.7 Sonnet,0.335
+Qwen3-Max,0.1512
+Pangu Ultra,0.10692
+Ling-1T,0.06000001
+Hunyuan-TurboS,0.054

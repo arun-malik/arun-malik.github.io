@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="AI training compute, compute concentration, Epoch AI, notable AI models, training FLOPs, AI economics, estimate coverage">
+    <!-- Open Graph / Social Cards -->
+    <meta property="og:title" content="A few AI models dominate the compute we can see">
+    <meta property="og:description" content="Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year&#x27;s entries. Concentration and visibility are different leadership signals.">
+    <meta property="og:url" content="https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="A few AI models dominate the compute we can see">
+    <meta name="twitter:description" content="Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year&#x27;s entries. Concentration and visibility are different leadership signals.">
+    <link rel="alternate" type="application/atom+xml" title="Arun Malik" href="/feed.xml">
+    <meta name="publish-at" content="2026-12-30T08:00-08:00">
+    <title>A few AI models dominate the compute we can see - Arun Malik</title>
+    <meta name="description" content="Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year&#x27;s entries. Concentration and visibility are different leadership signals.">
+    <link rel="canonical" href="https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.json">
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "uti9a22v45");
+    </script>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9SFX09D06W"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-9SFX09D06W');
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A few AI models dominate the compute we can see", "description": "Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year's entries. Concentration and visibility are different leadership signals.", "datePublished": "2026-12-30", "url": "https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/", "image": "https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/og.png", "isPartOf": {"@type": "CollectionPage", "name": "Data Stories", "url": "https://blog.arunmalik.dev/data-stories/"}, "author": {"@type": "Person", "name": "Arun Malik", "url": "https://blog.arunmalik.dev/about/"}}</script>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --text: #1f2328;
+            --text-secondary: #656d76; --accent: #2563eb; --border: #d0d7de;
+            --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        [data-theme="dark"] {
+            color-scheme: dark;
+            --bg: #0d1117; --bg-secondary: #161b22; --text: #e6edf3;
+            --text-secondary: #a0a9b5; --accent: #79b8ff; --border: #30363d;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 1rem; line-height: 1.8; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; }
+        a { color: var(--accent); text-underline-offset: 0.18em; }
+        a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .skip-link { position: absolute; top: -5rem; left: 1rem; z-index: 10000; background: var(--bg); padding: 0.5rem 1rem; }
+        .skip-link:focus { top: 0.5rem; }
+        .site-header { padding: 2.5rem 0 1.75rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+        .site-nav, .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+        .site-nav { justify-content: space-between; }
+        .site-name { font-size: 1.125rem; font-weight: 700; color: var(--text); text-decoration: none; }
+        .nav-links { gap: 1.25rem; }
+        .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--text-secondary); text-decoration: none; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text); }
+        .theme-btn { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0.25rem; border: none; background: none; color: var(--text-secondary); cursor: pointer; }
+        .crumb { margin: 0 0 0.75rem; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+        .crumb a { text-decoration: none; }
+        .blog-header { padding-bottom: 1.5rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); }
+        h1 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.18; letter-spacing: -0.035em; text-wrap: balance; }
+        .blog-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.8125rem; color: var(--text-secondary); }
+        .blog-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem; }
+        .blog-tags span { padding: 0.1rem 0.6rem; border: 1px solid var(--border); border-radius: 999px; font-size: 0.75rem; color: var(--text-secondary); }
+        .lede { font-size: 1.15rem; line-height: 1.7; }
+        .content p { margin: 0 0 1.25rem; }
+        .content h2 { margin: 2.75rem 0 1rem; font-size: 1.4rem; line-height: 1.35; letter-spacing: -0.015em; }
+        .kstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 1.75rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .kstat { padding: 1rem 1.25rem 1rem 0; }
+        .kstat + .kstat { padding-left: 1.25rem; border-left: 1px solid var(--border); }
+        .kv { font-size: 2rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+        .kl { margin-top: 0.35rem; font-size: 0.8125rem; line-height: 1.5; color: var(--text-secondary); }
+        .chart-figure { margin: 2.25rem 0; padding: 1.25rem 1.25rem 1rem; border: 1px solid var(--border); border-radius: 10px; }
+        .chart-title { margin: 0 0 0.15rem !important; font-weight: 700; line-height: 1.45; }
+        .chart-hint { margin: 0 0 0.75rem !important; font-size: 0.8125rem; line-height: 1.6; color: var(--text-secondary); }
+        .ds-chart { width: 100%; }
+        .ds-data { margin-top: 0.75rem; font-size: 0.8125rem; }
+        .ds-data summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+        .ds-data[open] summary { margin-bottom: 0.5rem; }
+        .ds-data { overflow-x: auto; }
+        figcaption { margin-top: 0.75rem; color: var(--text-secondary); font-size: 0.8125rem; line-height: 1.7; }
+        .data-sources { padding-left: 1.25rem; font-size: 0.9375rem; }
+        .data-sources li { margin-bottom: 0.85rem; }
+        .data-sources a, .assumptions a, .method a, figcaption a { overflow-wrap: anywhere; }
+        .assumptions { padding-left: 1.25rem; font-size: 0.9375rem; }
+        .assumptions li { margin-bottom: 0.6rem; }
+        .method { padding: 1rem 1.15rem; border-left: 3px solid var(--accent); background: var(--bg-secondary); font-size: 0.9375rem; }
+        .watch-link { margin: 0.85rem 0 0; font-size: 0.9375rem; }
+        .video-embed { position: relative; aspect-ratio: 16 / 9; margin: 1rem 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; }
+        .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .insights-intro { color: var(--text-secondary); }
+        .insight { margin: 2.5rem 0 3rem; }
+        .insight-n { margin: 0 0 0.2rem !important; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+        .insight h3 { margin: 0 0 0.75rem; font-size: 1.25rem; line-height: 1.4; letter-spacing: -0.01em; }
+        .insight .chart-figure { margin: 1.25rem 0 1rem; }
+        .insight-method { font-size: 0.875rem; line-height: 1.7; color: var(--text-secondary); padding-left: 0.9rem; border-left: 2px solid var(--border); }
+        .pull { margin: 2.25rem 0; padding: 0.35rem 0 0.35rem 1.35rem; border-left: 5px solid var(--accent); }
+        .pull p { margin: 0 !important; font-size: clamp(1.3rem, 3.2vw, 1.65rem); font-weight: 700; line-height: 1.4; letter-spacing: -0.015em; text-wrap: balance; }
+        .so-what { padding: 0.8rem 1rem; border-radius: 8px; background: color-mix(in srgb, var(--accent) 9%, var(--bg)); font-weight: 600; line-height: 1.6; }
+        .so-what span { display: block; margin-bottom: 0.15rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+        .ds-table { width: 100%; border-collapse: collapse; }
+        .ds-table th, .ds-table td { padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+        .ds-table th:first-child, .ds-table td:last-child:not(:nth-child(2)) { text-align: left; }
+        @media (max-width: 680px) { .container { padding: 0 1.15rem; } .site-header { padding-top: 1.5rem; } .chart-figure { padding: 0.75rem; } .kstat + .kstat { padding-left: 0; border-left: 0; border-top: 1px solid var(--border); } }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to article</a>
+    <div class="container">
+        <header class="site-header">
+            <nav class="site-nav" aria-label="Main navigation">
+                <a class="site-name" href="/">Arun Malik</a>
+                <div class="nav-links">
+                    <a href="/series/">Series</a>
+                    <a href="/data-stories/" class="active" aria-current="page">Data Stories</a>
+                    <a href="/talks/">Presentations</a>
+                    <a href="/about/">About</a>
+                    <a href="/contact/">Contact</a>
+                    <button class="theme-btn" id="themeToggle" type="button" title="Toggle theme" aria-label="Toggle theme">
+                        <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                        <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        <main id="main-content">
+            <article>
+                <header class="blog-header">
+                    <p class="crumb"><a href="../">Data stories</a> &middot; AI</p>
+                    <h1>A few AI models dominate the compute we can see</h1>
+                    <div class="blog-meta"><span>Arun Malik</span><span>&middot;</span><span><time datetime="2026-12-30">December 30, 2026</time></span><span>&middot;</span><span>Data story</span></div>
+                    <div class="blog-tags" aria-label="Topics"><span>Data Story</span><span>AI</span><span>AI economics</span></div>
+                </header>
+                <div class="content">
+                    <p class="lede">Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year&#x27;s entries. Concentration and visibility are different leadership signals.</p>
+                    <div class="kstats"><div class="kstat"><div class="kv">5 of 41</div><div class="kl">models with training compute estimates, dated 2025</div></div><div class="kstat"><div class="kv">89.9%</div><div class="kl">of summed estimates belongs to those five</div></div><div class="kstat"><div class="kv">10.1%</div><div class="kl">belongs to the other 36 models</div></div></div>
+
+                    <noscript><p><img src="card.png" alt="2025: same five models, very different shares" width="100%"></p></noscript>
+                    <p>A long list of AI releases can make training scale look broadly distributed. It is not, at least within the estimates we can inspect. I took <a href="https://epoch.ai/data/notable_ai_models.csv">Epoch AI's public notable-models CSV</a>, grouped entries by publication year, and ranked the non-missing training compute estimates. For 2025, the latest complete calendar year, the file has 111 notable models and 41 compute estimates.</p>
+                    <p>Training compute is the estimated number of floating-point operations used to train a model, not its inference demand or a dollar bill. The proof chart shows the ten largest estimates in that 2025 group on a linear scale. These are dataset estimates, not a claim that developers disclosed measured totals.</p>
+                    <figure class="chart-figure" id="chart-training-estimates" aria-labelledby="title-training-estimates">
+                        <p class="chart-title" id="title-training-estimates">The proof: ten largest training compute estimates for models dated 2025</p>
+                        <p class="chart-hint">Linear scale, in units of 1e26 FLOP. Hover for values. These are the ten largest of 41 available estimates, not all 111 notable models. Grok 4 and GPT-5 have Speculative Confidence labels.</p>
+                        <div class="ds-chart" data-spec="spec-training-estimates" style="height:500px" role="img" aria-label="The proof: ten largest training compute estimates for models dated 2025"></div>
+                        <script type="application/json" id="spec-training-estimates">{"id": "ai-training-compute-concentration-training-estimates", "option": {"dataset": {"source": [["Model", "Estimated training compute (1e26 FLOP)"], ["Grok 4", 5.0000000000001], ["GPT-4.5", 3.8], ["Grok 3", 3.5], ["GPT-5", 0.66], ["Llama 4 Behemoth (preview)", 0.518400000000001], ["Claude 3.7 Sonnet", 0.335], ["Qwen3-Max", 0.1512], ["Pangu Ultra", 0.10692], ["Ling-1T", 0.06000001], ["Hunyuan-TurboS", 0.054]]}, "grid": {"left": 12, "right": 68, "top": 15, "bottom": 45, "containLabel": true}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}, "valueFormatter": "fmt:num"}, "xAxis": {"type": "value", "name": "Estimated training compute (1e26 FLOP)", "nameLocation": "middle", "nameGap": 30}, "yAxis": {"type": "category", "inverse": true, "axisLabel": {"width": 190, "overflow": "break"}}, "series": [{"type": "bar", "encode": {"x": 1, "y": 0}, "barMaxWidth": 25, "itemStyle": {"color": "#6d28d9"}, "markPoint": {"symbol": "circle", "symbolSize": 10, "data": [{"coord": [5.0000000000001, "Grok 4"], "value": 5.0000000000001}], "label": {"show": true, "position": "right", "formatter": "5.00", "fontSize": 16, "fontWeight": "bold"}}}]}, "magic": [], "zoom": null, "static": {}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Model</th><th scope="col">Estimated training compute (1e26 FLOP)</th></tr></thead><tbody><tr><th scope="row">Grok 4</th><td>5.0000000000001</td></tr><tr><th scope="row">GPT-4.5</th><td>3.8</td></tr><tr><th scope="row">Grok 3</th><td>3.5</td></tr><tr><th scope="row">GPT-5</th><td>0.66</td></tr><tr><th scope="row">Llama 4 Behemoth (preview)</th><td>0.518400000000001</td></tr><tr><th scope="row">Claude 3.7 Sonnet</th><td>0.335</td></tr><tr><th scope="row">Qwen3-Max</th><td>0.1512</td></tr><tr><th scope="row">Pangu Ultra</th><td>0.10692</td></tr><tr><th scope="row">Ling-1T</th><td>0.06000001</td></tr><tr><th scope="row">Hunyuan-TurboS</th><td>0.054</td></tr></tbody></table></details>
+                        <figcaption>Derived from Epoch AI, Notable AI models CSV, accessed December 2, 2026. Training compute estimates divided by 1e26. Chart by Arun Malik. <a href="data-training-estimates.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                    <p>Grok 4, GPT-4.5 and Grok 3 stand apart in this ranking. GPT-5 and Llama 4 Behemoth (preview) complete the top five. Behemoth remains a preview entry here because the unit of analysis is a notable-model record, not a generally available product.</p>
+                    <h2 id="insights">What the raw data does not show at first glance</h2>
+                    <p class="insights-intro">The chart above is the proof. The findings below are derived: they come from joining, re-cutting or reasoning across the data, and each one shows how it was derived.</p>
+                    <section class="insight" id="insight-concentrated-visible-scale" aria-labelledby="ih-concentrated-visible-scale">
+                        <p class="insight-n">Insight 1</p>
+                        <h3 id="ih-concentrated-visible-scale">12.2% of estimated models account for 89.9% of the visible sum</h3>
+                        <p><p>The five largest entries are <strong>5 of 41 models, or 12.2%</strong> of the estimated group. Together they account for <strong>89.9%</strong> of its summed training FLOPs. The remaining 36 models account for 10.1%. Counting models and weighting models by estimated training scale produce very different pictures of the same group.</p><p>This is concentration conditional on having an estimate. It is not concentration across all 111 notable models. Nor is the decimal a measure of certainty: Grok 4 and GPT-5 are marked <strong>Speculative</strong> in the CSV's Confidence field, and together contribute 37.7% of the full estimated sum.</p></p>
+                        <p class="so-what"><span>So what</span>Use release counts to discuss breadth, not as a proxy for how training scale is distributed.</p>
+                    <figure class="chart-figure" id="chart-concentration" aria-labelledby="title-concentration">
+                        <p class="chart-title" id="title-concentration">2025: same five models, very different shares</p>
+                        <p class="chart-hint">Each rectangle is a separate 100% whole. On the left, area counts the 41 models with estimates. On the right, area weights them by estimated training FLOP. Purple is the same top five in both; grey is the other 36. The 70 models without estimates are excluded, not zero-filled.</p>
+                        <div class="ds-chart" data-spec="spec-concentration" style="height:420px" role="img" aria-label="2025: same five models, very different shares"></div>
+                        <script type="application/json" id="spec-concentration">{"id": "ai-training-compute-concentration-concentration", "option": {"tooltip": {"trigger": "item", "valueFormatter": "fmt:pct1"}, "graphic": [{"type": "group", "left": "4%", "top": 18, "children": [{"type": "text", "style": {"text": "12.2%", "fill": "#6d28d9", "font": "700 40px sans-serif"}}, {"type": "text", "top": 49, "style": {"text": "of model records", "fill": "#475569", "font": "17px sans-serif"}}]}, {"type": "group", "left": "54%", "top": 18, "children": [{"type": "text", "style": {"text": "89.9%", "fill": "#6d28d9", "font": "700 40px sans-serif"}}, {"type": "text", "top": 49, "style": {"text": "of estimated FLOPs", "fill": "#475569", "font": "17px sans-serif"}}]}, {"type": "text", "left": "4%", "top": "79%", "style": {"text": "Top five models", "fill": "#6d28d9", "font": "600 17px sans-serif"}}, {"type": "text", "left": "54%", "top": "79%", "style": {"text": "Other 36 models", "fill": "#64748b", "font": "600 17px sans-serif"}}, {"type": "text", "left": "4%", "top": "91%", "style": {"text": "Two views of the same 41 estimated models", "fill": "#475569", "font": "15px sans-serif"}}], "series": [{"name": "Share of estimated models", "type": "treemap", "left": "4%", "top": "29%", "width": "42%", "height": "43%", "roam": false, "nodeClick": false, "breadcrumb": {"show": false}, "sort": false, "silent": false, "itemStyle": {"borderWidth": 0, "gapWidth": 3}, "label": {"show": false}, "data": [{"name": "Top five", "value": 12.195121951219512, "itemStyle": {"color": "#6d28d9"}}, {"name": "Other 36", "value": 87.8048780487805, "itemStyle": {"color": "#cbd5e1"}, "label": {"show": true, "formatter": "Other 36", "color": "#334155", "fontSize": 18}}]}, {"name": "Share of summed estimates", "type": "treemap", "left": "54%", "top": "29%", "width": "42%", "height": "43%", "roam": false, "nodeClick": false, "breadcrumb": {"show": false}, "sort": false, "itemStyle": {"borderWidth": 0, "gapWidth": 3}, "label": {"show": false}, "data": [{"name": "Top five", "value": 89.89246950271729, "itemStyle": {"color": "#6d28d9"}, "label": {"show": true, "formatter": "Top five", "color": "#ffffff", "fontSize": 18}}, {"name": "Other 36", "value": 10.10753049728271, "itemStyle": {"color": "#cbd5e1"}}]}]}, "magic": [], "zoom": null, "static": {"graphic": [{"type": "group", "left": "4%", "top": 22, "children": [{"type": "text", "style": {"text": "12.2%", "fill": "#6d28d9", "font": "700 58px sans-serif"}}, {"type": "text", "top": 70, "style": {"text": "of model records", "fill": "#475569", "font": "25px sans-serif"}}]}, {"type": "group", "left": "54%", "top": 22, "children": [{"type": "text", "style": {"text": "89.9%", "fill": "#6d28d9", "font": "700 58px sans-serif"}}, {"type": "text", "top": 70, "style": {"text": "of estimated FLOPs", "fill": "#475569", "font": "25px sans-serif"}}]}, {"type": "text", "left": "4%", "top": "79%", "style": {"text": "Top five models", "fill": "#6d28d9", "font": "600 24px sans-serif"}}, {"type": "text", "left": "54%", "top": "79%", "style": {"text": "Other 36 models", "fill": "#64748b", "font": "600 24px sans-serif"}}, {"type": "text", "left": "4%", "top": "91%", "style": {"text": "Two views of the same 41 estimated models", "fill": "#475569", "font": "22px sans-serif"}}], "series": [{"data": [{"name": "Top five", "value": 12.195121951219512, "itemStyle": {"color": "#6d28d9"}}, {"name": "Other 36", "value": 87.8048780487805, "itemStyle": {"color": "#cbd5e1"}, "label": {"show": true, "formatter": "Other 36", "color": "#334155", "fontSize": 28}}]}, {"data": [{"name": "Top five", "value": 89.89246950271729, "itemStyle": {"color": "#6d28d9"}, "label": {"show": true, "formatter": "Top five", "color": "#ffffff", "fontSize": 28}}, {"name": "Other 36", "value": 10.10753049728271, "itemStyle": {"color": "#cbd5e1"}}]}]}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Group</th><th scope="col">Models</th><th scope="col">Share of estimated models (%)</th><th scope="col">Sum of training estimates (FLOP)</th><th scope="col">Share of summed estimates (%)</th></tr></thead><tbody><tr><th scope="row">Top five</th><td>5</td><td>12.195121951219512</td><td>1.34784000000001e+27</td><td>89.89246950271729</td></tr><tr><th scope="row">Other 36</th><td>36</td><td>87.8048780487805</td><td>1.51551447866785e+26</td><td>10.10753049728271</td></tr></tbody></table></details>
+                        <figcaption>Derived from Epoch AI, Notable AI models CSV, accessed December 2, 2026. Shares of 41 model records and their summed training compute estimates. Chart and derivation by Arun Malik. <a href="data-concentration.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                        <p class="insight-method"><strong>How I derived this:</strong> <p><strong>How I derived this:</strong> select rows with Publication date from 2025-01-01 through 2025-12-31. Keep the 41 rows with a non-empty, positive Training compute (FLOP) value and sort descending. Model share = 100 * 5 / 41 = 12.1951%. Compute share = 100 * sum(top five estimates) / sum(all 41 estimates) = 100 * 1.34784000000001e27 / 1.499391447866795e27 = 89.8925%. The other group has 41 - 5 = 36 models and 100 - 89.8925 = 10.1075% of the estimated sum. The two top-five entries marked Speculative sum to 5.6600000000001e26 FLOP; dividing by the same denominator gives 37.7486%. No missing values enter these sums.</p></p>
+                    </section>
+                    <section class="insight" id="insight-shrinking-visibility" aria-labelledby="ih-shrinking-visibility">
+                        <p class="insight-n">Insight 2</p>
+                        <h3 id="ih-shrinking-visibility">The release list grew while compute visibility shrank</h3>
+                        <p><p>In 2022, the CSV supplies compute estimates for <strong>60 of 91</strong> notable models, or <strong>65.9%</strong>. In 2025 it supplies estimates for <strong>41 of 111</strong>, or <strong>36.9%</strong>. That is a <strong>29.0 percentage-point drop</strong> in coverage, even as the annual list grows. The two intervening years also have lower coverage than their predecessors in this snapshot.</p><p>In 2025, 70 model records have no compute estimate. Their compute is unknown, not zero. The data cannot tell us whether adding those estimates would raise or lower the top-five share. This is a retrospective coverage comparison within today's file, not a historical measurement of what was disclosed in each year.</p></p>
+                        <p class="so-what"><span>So what</span>Put estimate coverage beside every concentration claim, and keep unknown compute out of zero-filled totals.</p>
+                    <figure class="chart-figure" id="chart-coverage" aria-labelledby="title-coverage">
+                        <p class="chart-title" id="title-coverage">A widening list, a narrowing window: 2022 to 2025</p>
+                        <p class="chart-hint">Slopes compare the first and last complete publication-year cohorts. The list grows from 91 to 111 records, while records with estimates fall from 60 to 41. Coverage falls from 65.9% to 36.9%. Open the table for the intervening years. This is one December 2026 snapshot, not historical disclosure tracking.</p>
+                        <div class="ds-chart" data-spec="spec-coverage" style="height:400px" role="img" aria-label="A widening list, a narrowing window: 2022 to 2025"></div>
+                        <script type="application/json" id="spec-coverage">{"id": "ai-training-compute-concentration-coverage", "option": {"color": ["#64748b", "#6d28d9"], "grid": {"left": 145, "right": 170, "top": 90, "bottom": 45}, "tooltip": {"trigger": "axis", "valueFormatter": "fmt:int"}, "xAxis": {"type": "category", "data": ["2022", "2025"], "boundaryGap": false, "axisTick": {"show": false}, "axisLine": {"show": false}, "axisLabel": {"fontSize": 18, "fontWeight": "bold", "margin": 20}}, "yAxis": {"type": "value", "min": 0, "max": 120, "show": false}, "graphic": [{"type": "text", "left": "center", "top": 4, "style": {"text": "Coverage: 65.9% to 36.9%", "fill": "#6d28d9", "font": "700 24px sans-serif"}}, {"type": "text", "left": "center", "top": 40, "style": {"text": "29.0 percentage points less visibility", "fill": "#475569", "font": "16px sans-serif"}}], "series": [{"name": "All notable models", "type": "line", "symbol": "circle", "symbolSize": 13, "lineStyle": {"width": 4}, "data": [{"value": 91, "label": {"show": true, "position": "left", "formatter": "All models\n91", "fontSize": 17, "lineHeight": 24}}, {"value": 111, "label": {"show": true, "position": "right", "formatter": "111\nAll models", "fontSize": 17, "lineHeight": 24}}]}, {"name": "With compute estimate", "type": "line", "symbol": "circle", "symbolSize": 13, "lineStyle": {"width": 4}, "data": [{"value": 60, "label": {"show": true, "position": "left", "formatter": "With estimates\n60", "fontSize": 17, "lineHeight": 24}}, {"value": 41, "label": {"show": true, "position": "right", "formatter": "41\nWith estimates", "fontSize": 17, "lineHeight": 24}}]}]}, "magic": [], "zoom": null, "static": {"xAxis": {"axisLabel": {"fontSize": 26}}, "series": [{"symbolSize": 19}, {"symbolSize": 19}]}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Publication year</th><th scope="col">All notable models</th><th scope="col">With compute estimate</th><th scope="col">Missing compute estimate</th><th scope="col">Estimate coverage (%)</th></tr></thead><tbody><tr><th scope="row">2022</th><td>91</td><td>60</td><td>31</td><td>65.93406593406593</td></tr><tr><th scope="row">2023</th><td>119</td><td>65</td><td>54</td><td>54.621848739495796</td></tr><tr><th scope="row">2024</th><td>99</td><td>46</td><td>53</td><td>46.464646464646464</td></tr><tr><th scope="row">2025</th><td>111</td><td>41</td><td>70</td><td>36.93693693693694</td></tr></tbody></table></details>
+                        <figcaption>Derived from Epoch AI, Notable AI models CSV, accessed December 2, 2026. Estimated-row count divided by all notable-model rows in each publication year. Chart and derivation by Arun Malik. <a href="data-coverage.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                    <figure class="chart-figure" id="chart-visibility-gap" aria-labelledby="title-visibility-gap">
+                        <p class="chart-title" id="title-visibility-gap">2025: 70 models sit outside the compute picture</p>
+                        <p class="chart-hint">One circle is one notable-model record, read left to right and top to bottom. Purple: 41 records with a compute estimate. Grey: 70 with no estimate. Circle area does not encode compute; missing compute is unknown, not zero.</p>
+                        <div class="ds-chart" data-spec="spec-visibility-gap" style="height:410px" role="img" aria-label="2025: 70 models sit outside the compute picture"></div>
+                        <script type="application/json" id="spec-visibility-gap">{"id": "ai-training-compute-concentration-visibility-gap", "option": {"tooltip": {"trigger": "item", "formatter": "{a}<br>One circle = one model record"}, "grid": {"left": "5%", "right": "5%", "top": 130, "bottom": 30}, "xAxis": {"type": "value", "min": -0.5, "max": 14.5, "show": false}, "yAxis": {"type": "value", "inverse": true, "min": -0.5, "max": 7.5, "show": false}, "graphic": [{"type": "text", "left": "5%", "top": 8, "style": {"text": "41 with estimates", "fill": "#6d28d9", "font": "700 25px sans-serif"}}, {"type": "text", "left": "5%", "top": 48, "style": {"text": "70 without estimates", "fill": "#64748b", "font": "700 25px sans-serif"}}, {"type": "text", "left": "5%", "top": 92, "style": {"text": "Only 36.9% of 111 records have an estimate", "fill": "#475569", "font": "16px sans-serif"}}], "series": [{"name": "With compute estimate", "type": "scatter", "symbol": "circle", "symbolSize": 19, "itemStyle": {"color": "#6d28d9"}, "data": [[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0], [10, 0], [11, 0], [12, 0], [13, 0], [14, 0], [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [10, 2]]}, {"name": "No compute estimate", "type": "scatter", "symbol": "circle", "symbolSize": 19, "itemStyle": {"color": "#94a3b8"}, "data": [[11, 2], [12, 2], [13, 2], [14, 2], [0, 3], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [6, 3], [7, 3], [8, 3], [9, 3], [10, 3], [11, 3], [12, 3], [13, 3], [14, 3], [0, 4], [1, 4], [2, 4], [3, 4], [4, 4], [5, 4], [6, 4], [7, 4], [8, 4], [9, 4], [10, 4], [11, 4], [12, 4], [13, 4], [14, 4], [0, 5], [1, 5], [2, 5], [3, 5], [4, 5], [5, 5], [6, 5], [7, 5], [8, 5], [9, 5], [10, 5], [11, 5], [12, 5], [13, 5], [14, 5], [0, 6], [1, 6], [2, 6], [3, 6], [4, 6], [5, 6], [6, 6], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [13, 6], [14, 6], [0, 7], [1, 7], [2, 7], [3, 7], [4, 7], [5, 7]]}]}, "magic": [], "zoom": null, "static": {"series": [{"symbolSize": 24}, {"symbolSize": 24}]}}</script>
+                        <details class="ds-data"><summary>Show the data table</summary><table class="ds-table"><thead><tr><th scope="col">Publication year</th><th scope="col">Estimate status</th><th scope="col">Model records</th><th scope="col">Share of model records (%)</th></tr></thead><tbody><tr><th scope="row">2025</th><td>With compute estimate</td><td>41</td><td>36.93693693693694</td></tr><tr><th scope="row">2025</th><td>No compute estimate</td><td>70</td><td>63.06306306306306</td></tr></tbody></table></details>
+                        <figcaption>Derived from Epoch AI, Notable AI models CSV, accessed December 2, 2026. 111 model records minus 41 with positive training compute estimates leaves 70 without an estimate. Chart by Arun Malik. <a href="data-visibility-gap.csv" download>Download the data (CSV)</a>.</figcaption>
+                    </figure>
+                        <p class="insight-method"><strong>How I derived this:</strong> <p><strong>How I derived this:</strong> for each complete publication year y from 2022 through 2025, count all notable-model rows N_y, then count rows with a non-empty, positive Training compute (FLOP) value K_y. Coverage_y = 100 * K_y / N_y; missing_y = N_y - K_y. The count pairs are 60/91, 65/119, 46/99 and 41/111. Coverage change = 100 * (41/111 - 60/91) = -28.9971 percentage points. The grey segment is 100 - coverage_y, a share of model records, never an estimate of missing compute.</p></p>
+                    </section>
+                    <h2>What this means for engineering leaders</h2>
+                    <blockquote class="pull"><p>A longer model menu is not evidence that training scale is broadly distributed.</p></blockquote>
+                    <p>Keep two lines on the decision dashboard: concentration among known estimates, and the share of models for which an estimate exists. The first describes the visible distribution. The second tells you how much of the model landscape that distribution leaves unmeasured. Neither substitutes for the other.</p>
+                    <p>For an engineering team, this is a reason to separate model selection from frontier-training economics. A model's training scale is not a benchmark of its suitability for your workload. Evaluate quality, latency, operating cost and substitutability directly. That recommendation is my interpretation, not a result measured by this dataset.</p>
+                    <p>There is an important boundary around the headline: Epoch's training compute definition includes pretrained base models used as components. Summing model records can therefore count shared training more than once. The result is a distribution of per-model estimates, not distinct training runs, total industry compute, compute consumed during 2025, market share or spending.</p>
+                    <h2 id="method">How these numbers were produced</h2>
+                    <div class="method"><p>Source snapshot: <a href="https://epoch.ai/data/notable_ai_models.csv">notable_ai_models.csv</a>, downloaded December 2, 2026. The explorer labels this CSV updated November 24, 2026. Use the notable subset as provided, across all domains, without organization, accessibility or confidence filters. Group by Publication date, not training date. Restrict comparisons to complete calendar years 2022 through 2025; do not compare partial 2026 with full 2025. Parse non-empty Training compute (FLOP) fields numerically and retain positive values. Missing values remain missing. All non-empty values in the analyzed years are finite and positive.</p><p>The proof chart shows the ten largest 2025 estimates, divided by 1e26 for legibility. The concentration chart uses all 41 estimates, and the coverage chart counts every row in each year's cohort. Calculations use unrounded inputs; displayed shares and percentage-point changes are rounded to one decimal. The source CSV is preserved under data/, alongside data/reproduce.py. From this story folder, run <code>python data/reproduce.py</code> to recreate the annual summary and the complete 41-model ranking, and check the chart values against the snapshot.</p></div>
+                    <h2 id="assumptions">Assumptions and limitations</h2>
+                    <ul class="assumptions">
+                        <li><strong>Scope:</strong> this is Epoch AI's non-exhaustive notable-model subset across all domains, not all AI models, all language models, all releases or a random sample. Its inclusion rules select historically or technically significant models.</li>
+                        <li><strong>Snapshot:</strong> the public CSV was accessed December 2, 2026; the explorer labels the notable-model download updated November 24, 2026. Historical rows and estimates can be added or revised. Coverage here is measured retrospectively in one snapshot, not as it was known in each publication year.</li>
+                        <li><strong>Time:</strong> a model belongs to the year in its Publication date field. Publication year is not the year all training work occurred. Only complete calendar years through 2025 are analyzed; 2026 is excluded. No forecast is made.</li>
+                        <li><strong>Unit:</strong> each CSV row is one model record. Variants, updates, fine-tunes and preview entries remain separate. There is no attempt to deduplicate training lineages, group organizations or restrict to generally available products.</li>
+                        <li><strong>Shared compute:</strong> Epoch defines training compute to include pretraining and pretrained base models used as components. Related records can therefore include the same underlying training. Sums are descriptive denominators over per-model estimates, not distinct training runs or total compute expended by the industry.</li>
+                        <li><strong>Measurement:</strong> Training compute (FLOP) contains reported or inferred point estimates. FLOP measures operations, not FLOP per second, spending, energy, hardware ownership, inference demand or model quality. No conversion to dollars is attempted.</li>
+                        <li><strong>Uncertainty:</strong> the analysis uses all available confidence categories without re-estimating values or constructing confidence intervals. Grok 4 and GPT-5 have Speculative Confidence labels and together contribute 37.7% of the 2025 estimated sum. Rankings and concentration are sensitive to estimate revisions. The displayed decimal is arithmetic precision, not measurement certainty.</li>
+                        <li><strong>Missingness:</strong> blank compute fields are unknown, never zero. Coverage counts available estimates, not necessarily developer disclosures. Missingness is not assumed random; no cause is inferred for the coverage change. The direction of concentration bias is unknown.</li>
+                        <li><strong>Derivations:</strong> top five means the five largest non-missing 2025 estimates. Compute share is their sum divided by all 41 estimated values; model share is 5/41. Remaining shares are complements. Coverage is estimated-row count divided by all notable-model rows in the same year; missing count is the difference. Percentage-point change subtracts coverage shares, not relative percentages.</li>
+                        <li><strong>Presentation:</strong> the proof chart displays only the ten largest of 41 estimates, on a linear axis in units of 1e26 FLOP. The full ranking is reproducible from the archived CSV. Percentages and percentage-point changes round to one decimal after calculation. Scientific-notation totals in prose are shortened for readability.</li>
+                        <li><strong>Interpretation:</strong> separating model breadth, visible training scale and workload-specific evaluation is my leadership recommendation. These charts do not establish supplier market power, competition, access to compute or the business value of larger training budgets.</li>
+                    </ul>
+                    <h2 id="sources">Sources and datasets</h2>
+                    <p>All figures come from the public sources below. Credit for the underlying data belongs to them; the charts, groupings and any mistakes are mine. Charts are built with <a href="https://echarts.apache.org/" target="_blank" rel="noopener">Apache ECharts</a>.</p>
+                    <ol class="data-sources">
+                        <li><a href="https://epoch.ai/data/ai-models" target="_blank" rel="noopener">Notable AI models</a>, Epoch AI (accessed Dec 2, 2026). Dataset: <a href="https://epoch.ai/data/notable_ai_models.csv" target="_blank" rel="noopener">https://epoch.ai/data/notable_ai_models.csv</a>. Used for: Every chart: model names, publication years, training compute estimates, annual row counts, confidence labels, concentration and coverage calculations.. License: CC BY 4.0.</li>
+                        <li><a href="https://epoch.ai/data/ai-models-documentation" target="_blank" rel="noopener">AI models dataset documentation</a>, Epoch AI (accessed Dec 2, 2026). Dataset: <a href="https://epoch.ai/data/ai-models-documentation" target="_blank" rel="noopener">https://epoch.ai/data/ai-models-documentation</a>. Used for: Context on dataset scope, notable-model selection, non-exhaustive coverage and ongoing revisions..</li>
+                        <li><a href="https://epoch.ai/data/ai-models-documentation/estimation" target="_blank" rel="noopener">AI models dataset: estimation</a>, Epoch AI (accessed Dec 2, 2026). Dataset: <a href="https://epoch.ai/data/ai-models-documentation/estimation" target="_blank" rel="noopener">https://epoch.ai/data/ai-models-documentation/estimation</a>. Used for: Definition of training FLOP, estimation methods and inclusion of pretrained base models, which prevents interpreting row sums as distinct training runs..</li>
+                    </ol>
+                </div>
+            </article>
+        </main>
+    </div>
+    <script>
+        const toggle = document.getElementById('themeToggle');
+        const sun = document.getElementById('sunIcon');
+        const moon = document.getElementById('moonIcon');
+        function setTheme(dark) {
+            document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+            sun.style.display = dark ? 'block' : 'none';
+            moon.style.display = dark ? 'none' : 'block';
+            localStorage.setItem('theme', dark ? 'dark' : 'light');
+        }
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setTheme(saved === 'dark' || (!saved && prefersDark));
+        toggle.addEventListener('click', () => {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            setTheme(!isDark);
+        });
+    </script>
+    <script src="../../assets/vendor/echarts/echarts.min.js"></script>
+    <script src="../../assets/datastory.js"></script>
+    <script src="/assets/site-header.js"></script>
+    <script src="/assets/nav-active.js"></script>
+    <script src="/assets/site-footer.js"></script>
+    <script src="/series/series-data.js"></script>
+    <script src="/assets/search.js"></script><script src="/assets/article-enhance.js"></script>
+    <script src="/assets/action-bar.js?v=2"></script>
+    <script src="/assets/reading-save.js"></script>
+    <script src="/assets/giscus.js"></script>
+    <script src="/assets/analytics.js" defer></script>
+</body>
+</html>

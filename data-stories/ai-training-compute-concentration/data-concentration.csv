@@ -1,0 +1,3 @@
+Group,Models,Share of estimated models (%),Sum of training estimates (FLOP),Share of summed estimates (%)
+Top five,5,12.195121951219512,1.34784000000001e+27,89.89246950271729
+Other 36,36,87.8048780487805,1.51551447866785e+26,10.10753049728271

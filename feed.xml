@@ -9,6 +9,17 @@
   <author>
     <name>Arun Malik</name>
   </author>
+<!-- embargo:2026-12-30T08:00-08:00 -->
+  <entry>
+    <title>A few AI models dominate the compute we can see</title>
+    <link href="https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/"/>
+    <id>https://blog.arunmalik.dev/data-stories/ai-training-compute-concentration/</id>
+    <published>2026-12-30T08:00:00-08:00</published>
+    <updated>2026-12-30T08:00:00-08:00</updated>
+    <summary>Five models account for 89.9% of summed training compute estimates among 41 notable models dated 2025. But those 41 are only 36.9% of that year&#x27;s entries. Concentration and visibility are different leadership signals.</summary>
+    <category term="Data Story"/><category term="AI"/><category term="AI economics"/>
+  </entry>
+<!-- /embargo -->
 <!-- embargo:2026-12-14T06:00-08:00 -->
   <entry>
     <title>How much agent capability survives a higher reliability bar</title>
