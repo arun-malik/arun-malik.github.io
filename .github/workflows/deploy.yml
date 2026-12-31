@@ -33,6 +33,9 @@ jobs:
       - name: Hide posts scheduled for later
         run: python3 tools/embargo.py --apply
 
+      - name: Add short links
+        run: python3 tools/short_links.py --apply
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

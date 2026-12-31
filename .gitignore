@@ -5,6 +5,9 @@ _*.txt
 node_modules/
 package-lock.json
 
+# Short links, written by tools/short_links.py on every deploy
+/s/
+
 # Python session logging tools
 __pycache__/
 *.pyc

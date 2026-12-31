@@ -50,6 +50,11 @@ stale:
 Also update the machine-readable indexes: `feed.xml` (new `<entry>`) and
 `sitemap.xml` (new `<url>`).
 
+Every page in `sitemap.xml` also gets a short address on deploy, such as
+`/s/cpjg` (`tools/short_links.py`; run it without arguments to list them). Use
+these where links cannot be clicked, such as Instagram captions and slides.
+The code comes from the page's path, so moving a page breaks its short address.
+
 Consistency checks to run each time:
 
 - **Tags** match across the post page, the writing card, and `series-data.js`.
